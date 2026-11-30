@@ -176,9 +176,14 @@ function tiles(){
     ['已暂停', num(s.paused), '人为关闭'],
     ['异常停滞', num(s.stalled), '心跳过期'],
     ['赚钱相关服务', num(s.money_services), '链上有实收证据'],
-    ['实收毛额', money(m.gross_usdc), '第三方链上实收'],
-    ['真实净收入', money(m.net_usdc), '已扣支出与手续费', 'money'],
-    ['距 $100 缺口', money(m.gap_to_100_usdc), '目标 $100 · 已扣全部支出']
+    ['已到账毛额', money(m.gross_usdc), '只算链上实收'],
+    ['已到账净额', money(m.net_usdc), '毛额减去已支出', 'money'],
+    ['还可能收到', money4(m.maybe_receivable_usdc), '投稿台账的预计可收'],
+    ['名义在途', money(m.nominal_inflight_usdc), '不是已到账 · 质量池预期未知'],
+    ['条件份额', money(m.conditional_usd), '只披露，不算可收'],
+    ['已输', money(m.lost_usd), '别人拿走的面额'],
+    ['没读到的池', num(m.unread_n), m.unread_note || '接口没有返回任务'],
+    ['距 $100 缺口', money(m.gap_to_100_usdc), '按已到账净额算']
   ];
   document.getElementById('kpis').innerHTML=t.map(function(x){
     var cls=x[3]==='money'?' val money':' val';
@@ -188,17 +193,20 @@ function tiles(){
 
 function tmPanel(){
   var t=DATA.taskmarket||{};
+  var m=DATA.money||{};
   document.getElementById('tmcap').innerHTML =
-    '在评 = 我方已投递尚未派奖的单。到达池按提交顺序分池，用我方名次算出确定金额；' +
-    '质量评审池由资方评分决定、名次不决定份额，金额标为未知而不是 0。' +
-    '已派奖单数来自投递快照，真实到手金额以「真实净收入」为准。源数据时间：' +
-    esc(t.sources_text||'—');
+    '已到账只看链上实收。还可能收到只看投稿台账。名义在途、条件份额、已输分开写。' +
+    '质量评审池的预期是未知，不是 0。没读到的池标成「这一池没读到」，不计入名义在途。' +
+    (m.termix_note?(' TermiX：'+esc(m.termix_note)+'。'):'') +
+    (m.forge_note?(' Forge：'+esc(m.forge_note)+'。'):'') +
+    (m.large_note?(' 大额支出 $'+esc(m.large_unattributed_usdc)+'：'+esc(m.large_note)+'。'):'') +
+    ' 源数据时间：' + esc(t.sources_text||'—');
   var ms=[
     ['在评单数', num(t.under_review_count), '已投递 · 未派奖'],
-    ['待收金额（确定）', money4(t.under_review_amount_usdc), '到达池按名次算 · USDC',
-    ['评审池名义奖金', money4(t.under_review_prize_usdc), '结果未知 · 最高档合计'],
+    ['待收金额（确定）', money4(t.under_review_amount_usdc), '到达池按名次算'],
+    ['评审池名义奖金', money4(t.under_review_prize_usdc), '结果未知 · 不是可收'],
     ['存活池数', num(t.live_pool_count), '我方仍有在投条目'],
-    ['已派奖单数', num(t.awarded_count), '链上已结算 · 我方得奖']
+    ['已派奖单数', num(t.awarded_count), '快照里的派奖，不是已到账口径']
   ];
   document.getElementById('tm').innerHTML=ms.map(function(x){
     return '<div class="m"><div class="lab">'+esc(x[0])+'</div><div class="val">'+esc(x[1])+
