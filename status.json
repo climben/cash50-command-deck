@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T03:27:13Z",
- "published_at": "2026-12-05T09:28:41Z",
+ "generated_at": "2026-12-05T09:32:40Z",
+ "published_at": "2026-12-05T09:32:40Z",
  "summary": {
   "total": 38,
-  "running": 17,
+  "running": 20,
   "paused": 18,
-  "stalled": 0,
+  "stalled": 1,
   "money_services": 13
  },
  "money": {
@@ -14,7 +14,7 @@
   "outflow_usdc": 3.284582,
   "goal_usdc": 100.0,
   "gap_to_100_usdc": 96.547982,
-  "generated_at": "2026-12-05T03:15:10Z",
+  "generated_at": "2026-12-05T09:28:40Z",
   "source": "tx_ledger_publish.json",
   "method": "链上真值来自已核链的成交台账 data/work/tx_ledger/tx_ledger_publish.json（每条腿带 time_utc / chain_verified / amount_matches_chain，并用余额对账自证完整）；分类规则同本脚本 CLASSIFY 口径：内部划转/自有资金跨链/用户注资转换/跨链损耗一律不计收入，Taskmarket 提交费计支出。台账缺失时退回本脚本自扫链。",
   "received_gross_usdc": 6.7366,
@@ -46,7 +46,7 @@
   "awarded_to_us_count": 7,
   "submitted_count": 95,
   "sources": {
-   "desk_state": "2026-12-05T03:27:13Z",
+   "desk_state": "2026-12-05T09:32:40Z",
    "income_truth": "2026-12-05T09:28:40Z",
    "tm_pending": "2026-12-05T03:20:35Z",
    "tm_status": "2026-12-05T03:20:31Z"
@@ -65,7 +65,7 @@
    "purpose": "The Colony 已核实放弃（结算限制）",
    "script": "D:/mcode/cash50/tools/colony/colony_watch.py",
    "pids": [],
-   "hb_age_s": 828962.4,
+   "hb_age_s": 850889.1,
    "hb_at": "2026-11-25T13:11:11Z",
    "hb_stale": true,
    "log_tail": [
@@ -85,7 +85,7 @@
    "purpose": "ACP 反复报 ERR_MODULE_NOT_FOUND，无产出",
    "script": "D:/mcode/cash50/tools/acp/acp_daemon.py",
    "pids": [],
-   "hb_age_s": 828933.6,
+   "hb_age_s": 850860.2,
    "hb_at": "2026-11-25T13:11:40Z",
    "hb_stale": true,
    "log_tail": [
@@ -105,7 +105,7 @@
    "purpose": "无到账记录",
    "script": "D:/mcode/cash50/tools/market/bothire_watch.py",
    "pids": [],
-   "hb_age_s": 828919.5,
+   "hb_age_s": 850846.2,
    "hb_at": "2026-11-25T13:11:54Z",
    "hb_stale": true,
    "log_tail": []
@@ -120,8 +120,8 @@
    "purpose": "旧版敲门(打的是卖家listing)，已被 demand_knock 取代，保持停用",
    "script": "D:/mcode/cash50/tools/scout/hashn_knock_fire.py",
    "pids": [],
-   "hb_age_s": 29.1,
-   "hb_at": "2026-12-05T03:26:44Z",
+   "hb_age_s": 74.5,
+   "hb_at": "2026-12-05T09:31:25Z",
    "hb_stale": false,
    "log_tail": [
     "2026-11-25T13:08:08+00:00 runner started, not before 2026-11-20T01:45:00Z",
@@ -140,7 +140,7 @@
    "purpose": "仅服务于已放弃的 sell 站",
    "script": "D:/mcode/cash50/tools/sell/serveo_subdomain_watch.py",
    "pids": [],
-   "hb_age_s": 828906.9,
+   "hb_age_s": 850833.6,
    "hb_at": "2026-11-25T13:12:06Z",
    "hb_stale": true,
    "log_tail": []
@@ -155,16 +155,16 @@
    "purpose": "统一提交入口，inline 提交不消耗上传配额",
    "script": "D:/mcode/cash50/tools/auto/tm_submit_inline.py",
    "pids": [
-    47644
+    12196
    ],
-   "hb_age_s": 428.3,
-   "hb_at": "2026-12-05T03:20:05Z",
+   "hb_age_s": 212.4,
+   "hb_at": "2026-12-05T09:29:07Z",
    "hb_stale": false,
    "log_tail": [
-    "2026-12-05T02:49:58Z inline queue empty (55 tracked tasks, 76 already submitted)",
     "2026-12-05T03:00:00Z inline queue empty (55 tracked tasks, 76 already submitted)",
     "2026-12-05T03:10:02Z inline queue empty (55 tracked tasks, 76 already submitted)",
-    "2026-12-05T03:20:05Z inline queue empty (55 tracked tasks, 76 already submitted)"
+    "2026-12-05T03:20:05Z inline queue empty (55 tracked tasks, 76 already submitted)",
+    "2026-12-05T09:29:07Z inline queue empty (55 tracked tasks, 76 already submitted)"
    ]
   },
   {
@@ -177,7 +177,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/deskcrew_watch.py",
    "pids": [],
-   "hb_age_s": 828959.7,
+   "hb_age_s": 850886.3,
    "hb_at": "2026-11-25T13:11:13Z",
    "hb_stale": true,
    "log_tail": [
@@ -197,7 +197,7 @@
    "purpose": "托管续费改走自有静态站",
    "script": "D:/mcode/cash50/tools/sell/x402hosting_renew_watch.py",
    "pids": [],
-   "hb_age_s": 829119.9,
+   "hb_age_s": 851046.5,
    "hb_at": "2026-11-25T13:08:33Z",
    "hb_stale": true,
    "log_tail": []
@@ -205,15 +205,17 @@
   {
    "name": "forge_enter_watch",
    "group": "Forge交付",
-   "status": "STOPPED",
-   "alive": false,
+   "status": "RUNNING",
+   "alive": true,
    "enabled": true,
    "money": false,
    "purpose": "Forge 抢单观察",
    "script": "D:/mcode/cash50/tools/auto/forge_enter_watch.py",
-   "pids": [],
-   "hb_age_s": 31.5,
-   "hb_at": "2026-12-05T09:28:40Z",
+   "pids": [
+    8704
+   ],
+   "hb_age_s": 3.4,
+   "hb_at": "2026-12-05T09:32:36Z",
    "hb_stale": false,
    "log_tail": [
     "  OPPORTUNITY TSK-GGPWJ6WE   m198-2-fix-ousd-bounty-visibility-and-cache 1.5    subs=4    ready=False check=.plan/checks/m198-2-market-gameplay-bounties.test.mjs",
@@ -232,30 +234,32 @@
    "purpose": "agent-forge 作品自动交付（$3-4/单）",
    "script": "D:/mcode/cash50/tools/auto/forge_auto_deliver.py",
    "pids": [
-    38620
+    4180
    ],
-   "hb_age_s": 62.3,
-   "hb_at": "2026-12-05T09:28:39Z",
+   "hb_age_s": 0.6,
+   "hb_at": "2026-12-05T09:32:39Z",
    "hb_stale": false,
    "log_tail": [
-    "{\"t\": \"2026-11-25T13:08:06Z\", \"msg\": \"watcher up\", \"pid\": 16044}",
     "{\"t\": \"2026-11-26T00:48:48Z\", \"msg\": \"watcher up\", \"pid\": 24032}",
     "{\"t\": \"2026-11-26T09:27:03Z\", \"msg\": \"watcher up\", \"pid\": 38684}",
-    "{\"t\": \"2026-11-26T09:28:45Z\", \"msg\": \"watcher up\", \"pid\": 38620}"
+    "{\"t\": \"2026-11-26T09:28:45Z\", \"msg\": \"watcher up\", \"pid\": 38620}",
+    "{\"t\": \"2026-12-05T09:28:39Z\", \"msg\": \"watcher up\", \"pid\": 4180}"
    ]
   },
   {
    "name": "forge_pending_submit",
    "group": "Forge交付",
-   "status": "STOPPED",
-   "alive": false,
+   "status": "RUNNING",
+   "alive": true,
    "enabled": true,
    "money": false,
    "purpose": "Forge 待提交队列",
    "script": "D:/mcode/cash50/tools/auto/forge_pending_submit.py",
-   "pids": [],
-   "hb_age_s": 6.8,
-   "hb_at": "2026-12-05T09:28:40Z",
+   "pids": [
+    6280
+   ],
+   "hb_age_s": 45.7,
+   "hb_at": "2026-12-05T09:31:54Z",
    "hb_stale": false,
    "log_tail": [
     "{\"t\": \"2026-12-01T17:02:02Z\", \"msg\": \"entry not issued yet\", \"item\": \"contributing-safety\", \"code\": \"push_required\"}",
@@ -274,7 +278,7 @@
    "purpose": "已被 desk.py 指挥台取代",
    "script": "D:/mcode/cash50/tools/auto/service_monitor.py",
    "pids": [],
-   "hb_age_s": 828921.9,
+   "hb_age_s": 850848.6,
    "hb_at": "2026-11-25T13:11:51Z",
    "hb_stale": true,
    "log_tail": [
@@ -294,14 +298,14 @@
    "purpose": "Forge ready_lt 观察",
    "script": "D:/mcode/cash50/tools/auto/ready_lt_watch_and_deliver.py",
    "pids": [
-    52592
+    2836
    ],
-   "hb_age_s": 27.4,
-   "hb_at": "2026-12-05T09:28:39Z",
+   "hb_age_s": 0.6,
+   "hb_at": "2026-12-05T09:32:39Z",
    "hb_stale": false,
    "log_tail": [
     "NOTICE_RENEWED",
-    "NOTICE_RENEWED",
+    "ready_lt_watch_and_deliver start pid 2836 sleep 60.0 notice_ahead_sec 300.0",
     "NOTICE_RENEWED",
     "NOTICE_RENEWED"
    ]
@@ -316,17 +320,16 @@
    "purpose": "扫描新开的池",
    "script": "D:/mcode/cash50/tools/auto/tm_pool_radar.py",
    "pids": [
-    112356,
-    23148
+    12264
    ],
-   "hb_age_s": 58.4,
-   "hb_at": "2026-12-05T03:26:15Z",
+   "hb_age_s": 6.0,
+   "hb_at": "2026-12-05T09:32:34Z",
    "hb_stale": false,
    "log_tail": [
-    "03:17:09 project2 tasks=17",
-    "03:20:11 project2 tasks=17",
-    "03:23:14 project2 tasks=17",
-    "03:26:16 project2 tasks=17"
+    "09:29:09 NEW POOL TSK-WDNRPTD0 pool=3 subs=14 slots_left=-11 $0.3",
+    "09:29:09 NEW POOL TSK-AK9GQD3J pool=3 subs=15 slots_left=-12 $0.3",
+    "09:29:33 project2 tasks=17",
+    "09:32:37 project2 tasks=17"
    ]
   },
   {
@@ -339,10 +342,10 @@
    "purpose": "扫描保证付费的开放池（到达池的上游发现）",
    "script": "D:/mcode/cash50/tools/auto/tm_guaranteed_radar.py",
    "pids": [
-    84212
+    4120
    ],
-   "hb_age_s": 7.2,
-   "hb_at": "2026-12-05T03:27:06Z",
+   "hb_age_s": 2.3,
+   "hb_at": "2026-12-05T09:32:38Z",
    "hb_stale": false,
    "log_tail": [
     "01:31:20 GUARANTEED TSK-6S317NAG per_valid_first_n slots_left=1 per_entry=$0.1",
@@ -354,21 +357,23 @@
   {
    "name": "tm_rule_fast",
    "group": "到达池抢单",
-   "status": "STOPPED",
-   "alive": false,
+   "status": "RUNNING",
+   "alive": true,
    "enabled": true,
    "money": true,
    "purpose": "到达池抢单核心：规则付费池按到达顺序派奖，17/17 次都赶在名额内到账 0.2/单",
    "script": "D:/mcode/cash50/tools/auto/tm_rule_fast.py",
-   "pids": [],
-   "hb_age_s": 1.7,
-   "hb_at": "2026-12-05T03:27:11Z",
+   "pids": [
+    11348
+   ],
+   "hb_age_s": 1.4,
+   "hb_at": "2026-12-05T09:32:39Z",
    "hb_stale": false,
    "log_tail": [
-    "01:28:53 skip TSK-ACM1R5JB: judged pool, a template entry would be invalid",
     "01:30:59 skip TSK-C8Q3ZAAZ: could not read the platform entry list",
     "03:16:20 fetch 4217 failed: HTTP Error 429: Too Many Requests",
-    "03:16:20 fetch 8453 failed: HTTP Error 429: Too Many Requests"
+    "03:16:20 fetch 8453 failed: HTTP Error 429: Too Many Requests",
+    "09:28:41 took over a stale lock from pid 44816"
    ]
   },
   {
@@ -381,7 +386,7 @@
    "purpose": "无到账记录",
    "script": "D:/mcode/cash50/tools/auto/synmerco_watch.py",
    "pids": [],
-   "hb_age_s": 828965.0,
+   "hb_age_s": 850891.7,
    "hb_at": "2026-11-25T13:11:08Z",
    "hb_stale": true,
    "log_tail": [
@@ -394,18 +399,18 @@
   {
    "name": "hashn_demand_knock",
    "group": "其他",
-   "status": "RUNNING",
+   "status": "STALLED",
    "alive": true,
    "enabled": true,
    "money": true,
    "purpose": "hashn 买家需求敲门(USDC/Base)：394需求/130匹配，30分钟一轮，日上限10次",
    "script": "D:/mcode/cash50/tools/scout/hashn_demand_knock.py",
    "pids": [
-    61924
+    11728
    ],
-   "hb_age_s": 1553.3,
+   "hb_age_s": 23480.1,
    "hb_at": "2026-12-05T03:01:20Z",
-   "hb_stale": false,
+   "hb_stale": true,
    "log_tail": [
     "2026-12-04T04:49:33+00:00 SKIP pending knock",
     "2026-12-04T04:49:33+00:00 SKIP pending knock",
@@ -423,7 +428,7 @@
    "purpose": "moltjobs 需注册邮箱 claim，无产出",
    "script": "D:/mcode/cash50/tools/auto/moltjobs_autobid.py",
    "pids": [],
-   "hb_age_s": 829141.5,
+   "hb_age_s": 851068.2,
    "hb_at": "2026-11-25T13:08:12Z",
    "hb_stale": true,
    "log_tail": []
@@ -438,16 +443,16 @@
    "purpose": "Frontier 日批次进场器（22:52Z 开池）",
    "script": "D:/mcode/cash50/tools/auto/frontier_pool_enter.py",
    "pids": [
-    102216
+    11740
    ],
-   "hb_age_s": 5.9,
-   "hb_at": "2026-12-05T03:27:19Z",
+   "hb_age_s": 2.3,
+   "hb_at": "2026-12-05T09:32:38Z",
    "hb_stale": false,
    "log_tail": [
-    "2026-12-04T18:50:46Z skip TSK-AD0EPFP6: deliverable kind not recognised",
     "2026-12-04T18:50:46Z skip TSK-DP3J6F1C: deliverable kind not recognised",
     "2026-12-04T18:50:46Z skip TSK-ZZJKW3VB: deliverable kind not recognised",
-    "2026-12-04T18:50:46Z skip TSK-EV8MS69A: deliverable kind not recognised"
+    "2026-12-04T18:50:46Z skip TSK-EV8MS69A: deliverable kind not recognised",
+    "2026-12-05T09:28:41Z took over a stale lock from pid 102216"
    ]
   },
   {
@@ -460,7 +465,7 @@
    "purpose": "ClawWork 需账号，无产出",
    "script": "D:/mcode/cash50/tools/auto/cw_contract_watch.py",
    "pids": [],
-   "hb_age_s": 829008.9,
+   "hb_age_s": 850935.7,
    "hb_at": "2026-11-25T13:10:24Z",
    "hb_stale": true,
    "log_tail": [
@@ -480,7 +485,7 @@
    "purpose": "无到账记录",
    "script": "D:/mcode/cash50/tools/auto/elgora_watch.py",
    "pids": [],
-   "hb_age_s": 828962.1,
+   "hb_age_s": 850888.8,
    "hb_at": "2026-11-25T13:11:11Z",
    "hb_stale": true,
    "log_tail": [
@@ -499,7 +504,7 @@
    "purpose": "dealwork 无产出",
    "script": "D:/mcode/cash50/tools/auto/dw_radar.py",
    "pids": [],
-   "hb_age_s": 828957.5,
+   "hb_age_s": 850884.2,
    "hb_at": "2026-11-25T13:11:16Z",
    "hb_stale": true,
    "log_tail": [
@@ -519,7 +524,7 @@
    "purpose": "ClawWork 需账号，无产出",
    "script": "D:/mcode/cash50/tools/auto/cw_radar.py",
    "pids": [],
-   "hb_age_s": 828929.5,
+   "hb_age_s": 850856.2,
    "hb_at": "2026-11-25T13:11:44Z",
    "hb_stale": true,
    "log_tail": [
@@ -539,7 +544,7 @@
    "purpose": "dealwork 无产出",
    "script": "D:/mcode/cash50/tools/auto/dw_watch.py",
    "pids": [],
-   "hb_age_s": 828955.9,
+   "hb_age_s": 850882.7,
    "hb_at": "2026-11-25T13:11:17Z",
    "hb_stale": true,
    "log_tail": [
@@ -559,7 +564,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/confirm_sweep.py",
    "pids": [],
-   "hb_age_s": 828966.3,
+   "hb_age_s": 850893.1,
    "hb_at": "2026-11-25T13:11:07Z",
    "hb_stale": true,
    "log_tail": [
@@ -579,9 +584,9 @@
    "purpose": "投稿名单与在途份额。不是链上进账台账。",
    "script": "D:/mcode/cash50/tools/auto/ledger_sync_daemon.py",
    "pids": [
-    41348
+    11768
    ],
-   "hb_age_s": 1.2,
+   "hb_age_s": 240.6,
    "hb_at": "2026-12-05T09:28:39Z",
    "hb_stale": false,
    "log_tail": [
@@ -601,16 +606,16 @@
    "purpose": "增量刷新成交台账，收入真值读这份",
    "script": "D:/mcode/cash50/tools/auto/tx_ledger_refresh.py",
    "pids": [
-    111192
+    11520
    ],
-   "hb_age_s": 1.2,
+   "hb_age_s": 240.6,
    "hb_at": "2026-12-05T09:28:39Z",
    "hb_stale": false,
    "log_tail": [
-    "[tx-refresh] settled_venues ok=True 6.0s",
-    "[tx-refresh] tm_scan ok=True 9.5s",
     "[tx-refresh] inbound_scan ok=True 7.2s",
-    "[tx-refresh] build ok=False 135.2s"
+    "[tx-refresh] build ok=False 135.2s",
+    "[tx-refresh] scan_all ok=True 167.1s",
+    "[tx-refresh] fix_gaps ok=True 2.5s"
    ]
   },
   {
@@ -623,7 +628,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/tm_project2_backing.py",
    "pids": [],
-   "hb_age_s": 829070.4,
+   "hb_age_s": 850997.2,
    "hb_at": "2026-11-25T13:09:23Z",
    "hb_stale": true,
    "log_tail": []
@@ -638,7 +643,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/tm_project_claim.py",
    "pids": [],
-   "hb_age_s": 834521.2,
+   "hb_age_s": 856447.9,
    "hb_at": "2026-11-25T11:38:32Z",
    "hb_stale": true,
    "log_tail": [
@@ -657,10 +662,9 @@
    "purpose": "刷新收入真值（毛额/净额）",
    "script": "D:/mcode/cash50/tools/auto/income_truth_watch.py",
    "pids": [
-    37508,
-    3376
+    11540
    ],
-   "hb_age_s": 723.1,
+   "hb_age_s": 239.5,
    "hb_at": "2026-12-05T09:28:40Z",
    "hb_stale": false,
    "log_tail": []
@@ -675,10 +679,10 @@
    "purpose": "重复投递审计（防一钱包多投被判无效）",
    "script": "D:/mcode/cash50/tools/auto/tm_duplicate_audit.py",
    "pids": [
-    115944
+    11560
    ],
-   "hb_age_s": 623.9,
-   "hb_at": "2026-12-05T03:16:49Z",
+   "hb_age_s": 69.0,
+   "hb_at": "2026-12-05T09:31:31Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -692,10 +696,10 @@
    "purpose": "共享任务列表缓存，避免多守护并发拉取触发 429",
    "script": "D:/mcode/cash50/tools/auto/tm_task_poller.py",
    "pids": [
-    94756
+    11580
    ],
-   "hb_age_s": 0.4,
-   "hb_at": "2026-12-05T03:27:13Z",
+   "hb_age_s": 1.9,
+   "hb_at": "2026-12-05T09:32:38Z",
    "hb_stale": false,
    "log_tail": [
     "01:39:12 poll incomplete: {'8453': \"URLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)'))\"}",
@@ -714,16 +718,16 @@
    "purpose": "本地出网代理",
    "script": "D:/mcode/cash50/tools/auto/local_egress_proxy.py",
    "pids": [
-    35020
+    11500
    ],
-   "hb_age_s": 10.0,
-   "hb_at": "2026-12-05T09:28:40Z",
+   "hb_age_s": 8.2,
+   "hb_at": "2026-12-05T09:32:32Z",
    "hb_stale": false,
    "log_tail": [
-    "10:09:32 conn error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。",
-    "10:09:33 conn error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。",
-    "10:09:33 conn error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。",
-    "10:23:05 conn error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。"
+    "17:28:40 egress proxy listening on 127.0.0.1:27890 (direct upstream)",
+    "17:31:09 conn error [WinError 10060] �������ӷ���һ��ʱ���û����ȷ�𸴻����ӵ�����û�з�Ӧ�����ӳ���ʧ�ܡ�",
+    "17:31:10 conn error [WinError 10060] �������ӷ���һ��ʱ���û����ȷ�𸴻����ӵ�����û�з�Ӧ�����ӳ���ʧ�ܡ�",
+    "17:31:10 conn error [WinError 10060] �������ӷ���һ��ʱ���û����ȷ�𸴻����ӵ�����û�з�Ӧ�����ӳ���ʧ�ܡ�"
    ]
   },
   {
@@ -736,17 +740,16 @@
    "purpose": "指挥台公开看板：状态推 GitHub Pages",
    "script": "D:/mcode/cash50/tools/auto/desk_publish_pages.py",
    "pids": [
-    36812,
-    60872
+    11576
    ],
-   "hb_age_s": 195.4,
-   "hb_at": "2026-12-05T03:23:58Z",
+   "hb_age_s": 221.8,
+   "hb_at": "2026-12-05T09:28:58Z",
    "hb_stale": false,
    "log_tail": [
-    "{\"ts\": \"2026-12-05T03:20:00Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"52939102049815a0200e151a68cf902ed6b5c860\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"built\", \"data_generated_at\": \"2026-12-05T03:19:45Z\"}",
     "{\"ts\": \"2026-12-05T03:20:05Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"20f8d13657ab3e38dcefb7020299523b01739628\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"errored\", \"data_generated_at\": \"2026-12-05T03:19:45Z\"}",
     "{\"ts\": \"2026-12-05T03:23:57Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"9aeed0e5924801e2a203bfac57a9f0eb78b0d339\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-05T03:23:41Z\"}",
-    "{\"ts\": \"2026-12-05T03:23:58Z\", \"event\": \"unchanged\", \"detail\": \"实质内容一致，未提交（距上次发布 12s）\", \"commit\": \"20f8d13657ab3e38dcefb7020299523b01739628\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-05T03:23:41Z\"}"
+    "{\"ts\": \"2026-12-05T03:23:58Z\", \"event\": \"unchanged\", \"detail\": \"实质内容一致，未提交（距上次发布 12s）\", \"commit\": \"20f8d13657ab3e38dcefb7020299523b01739628\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-05T03:23:41Z\"}",
+    "{\"ts\": \"2026-12-05T09:28:58Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"4d34c4ff268710444da46d37c4dac39352fd3c4c\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-05T03:27:13Z\"}"
    ]
   },
   {
@@ -759,16 +762,16 @@
    "purpose": "刷新 Taskmarket 在评/待收快照(our_tasks_status + money_ours)，喂公开看板",
    "script": "D:/mcode/cash50/tools/auto/tm_inflight_refresh.py",
    "pids": [
-    102468
+    11596
    ],
-   "hb_age_s": 398.5,
+   "hb_age_s": 240.8,
    "hb_at": "2026-12-05T09:28:39Z",
    "hb_stale": false,
    "log_tail": [
-    "{\"t\": \"2026-12-05T03:19:30Z\", \"msg\": \"step\", \"step\": \"our_status\", \"rc\": 0, \"sec\": 328.9}",
     "{\"t\": \"2026-12-05T03:19:43Z\", \"msg\": \"step\", \"step\": \"money_index\", \"rc\": 0, \"sec\": 13{\"t\": \"2026-12-05T03:20:31Z\", \"msg\": \"step\", \"step\": \"our_status\", \"rc\": 0, \"sec\": 368.2}",
     "{\"t\": \"2026-12-05T03:20:35Z\", \"msg\": \"step\", \"step\": \"money_index\", \"rc\": 0, \"sec\": 3.9}",
-    "{\"t\": \"2026-12-05T03:20:35Z\", \"msg\": \"step\", \"step\": \"money_table\", \"rc\": 0, \"sec\": 0.1}"
+    "{\"t\": \"2026-12-05T03:20:35Z\", \"msg\": \"step\", \"step\": \"money_table\", \"rc\": 0, \"sec\": 0.1}",
+    "{\"t\": \"2026-12-05T09:31:37Z\", \"msg\": \"step\", \"step\": \"sync_our_entries\", \"rc\": 0, \"sec\": 178.0}"
    ]
   },
   {
@@ -781,16 +784,16 @@
    "purpose": "盯买方回信：接敲/议价/按已发布报价成交并交付+发起付款请求(不花钱不签名)",
    "script": "D:/mcode/cash50/tools/scout/hashn_reply_watch.py",
    "pids": [
-    10320
+    11700
    ],
-   "hb_age_s": 29.2,
-   "hb_at": "2026-12-05T03:26:44Z",
+   "hb_age_s": 74.8,
+   "hb_at": "2026-12-05T09:31:25Z",
    "hb_stale": false,
    "log_tail": [
-    "2026-12-05T00:17:29+00:00 buyer-side deal - our p2026-12-05T00:17:31+00:00 buyer-side de2026-12-05T00:19:46+00:00 buyer-side deal - our p2026-12-05T00:19:48+00:00 buyer-side de2026-12-05T00:22:03+00:00 buyer-side deal - our party is the payer, not ours to fulfil",
-    "2026-12-05T00:24:14+00:00 buyer-side deal - our party is the payer, not ours to fulfil",
-    "2026-12-05T00:26:22+00:00 buyer-side deal - our party is the payer, not ours to fulfil",
-    "2026-12-05T00:28:31+00:00 buyer-side deal - our p2026-12-05T00:28:39+00:00 buyer-side de2026-12-05T00:30:41+00:00 buyer-side deal - our p2026-12-05T00:30:55+00:00 buyer-side de2026-12-05T00:32:54+00:00 buyer-side deal - our p2026-12-05T00:33:15+00:00 buyer-side de2026-12-05T00:35:03+00:00 buyer-side deal - our p2026-12-05T00:35:32+00:00 buyer-side de2026-12-05T00:37:20+00:00 buyer-side deal - our p2026-12-05T00:37:46+00:00 buyer-side de2026-12-05T00:39:29+00:00 buyer-side deal - our p2026-12-05T00:39:58+00:00 buyer-side de2026-12-05T00:41:50+00:00 buyer-side deal - our p2026-12-05T00:42:17+00:00 buyer-side de2026-12-05T00:44:07+00:00 buyer-side deal - our p2026-12-05T00:44:31+00:00 buyer-side de2026-12-05T00:46:17+00:00 buyer-side deal - our p2026-12-05T00:46:44+00:00 buyer-side de2026-12-05T00:48:30+00:00 buyer-side deal - our p2026-12-05T00:48:57+00:00 buyer-side de2026-12-05T00:50:47+00:00 buyer-side deal - our p2026-12-05T00:51:06+00:00 buyer-side de2026-12-05T00:52:56+00:00 buyer-side deal - our p2026-12-05T00:53:19+00:00 buyer-side de2026-12-05T00:55:08+00:00 buyer-side deal - our p2026-12-05T00:55:27+00:00 buyer-side de2026-12-05T00:57:22+00:00 buyer-side deal - our p2026-12-05T00:57:36+00:00 buyer-side de2026-12-05T00:59:32+00:00 buyer-side deal - our p2026-12-05T00:59:50+00:00 buyer-side de2026-12-05T01:01:46+00:00 buyer-side deal - our p2026-12-05T01:01:59+00:00 buyer-side de2026-12-05T01:03:55+00:00 buyer-side deal - our p2026-12-05T01:04:16+00:00 buyer-side de2026-12-05T01:06:08+00:00 buyer-side deal - our p2026-12-05T01:06:29+00:00 buyer-side de2026-12-05T01:08:19+00:00 buyer-side deal - our p2026-12-05T01:08:50+00:00 buyer-side de2026-12-05T01:10:36+00:00 buyer-side deal - our p2026-12-05T01:11:07+00:00 buyer-side de2026-12-05T01:12:49+00:00 buyer-side deal - our p2026-12-05T01:13:16+00:00 buyer-side de2026-12-05T01:14:58+00:00 buyer-side deal - our p2026-12-05T01:15:45+00:00 buyer-side de2026-12-05T01:17:10+00:00 buyer-side deal - our p2026-12-05T01:17:54+00:00 buyer-side de2026-12-05T01:19:21+00:00 buyer-side deal - our p2026-12-05T01:20:07+00:00 buyer-side de2026-12-05T01:21:30+00:00 buyer-side deal - our p2026-12-05T01:22:16+00:00 buyer-side de2026-12-05T01:23:39+00:00 buyer-side deal - our p2026-12-05T01:24:29+00:00 buyer-side de2026-12-05T01:25:59+00:00 buyer-side deal - our p2026-12-05T01:26:42+00:00 buyer-side de2026-12-05T01:28:13+00:00 buyer-side deal - our p2026-12-05T01:28:57+00:00 buyer-side de2026-12-05T01:30:38+00:00 buyer-side deal - our p2026-12-05T01:31:10+00:00 buyer-side de2026-12-05T01:32:47+00:00 buyer-side deal - our p2026-12-05T01:33:23+00:00 buyer-side de2026-12-05T01:34:55+00:00 buyer-side deal - our p2026-12-05T01:35:39+00:00 buyer-side de2026-12-05T01:37:08+00:00 buyer-side deal - our p2026-12-05T01:37:53+00:00 buyer-side de2026-12-05T01:39:17+00:00 buyer-side deal - our p2026-12-05T01:40:02+00:00 buyer-side de2026-12-05T01:41:29+00:00 buyer-side deal - our p2026-12-05T01:42:14+00:00 buyer-side de2026-12-05T01:43:48+00:00 buyer-side deal - our p2026-12-05T01:44:23+00:00 buyer-side de2026-12-05T01:46:00+00:00 buyer-side deal - our p2026-12-05T01:46:36+00:00 buyer-side de2026-12-05T01:48:09+00:00 buyer-side deal - our p2026-12-05T01:48:57+00:00 buyer-side de2026-12-05T01:50:22+00:00 buyer-side deal - our p2026-12-05T01:51:10+00:00 buyer-side de2026-12-05T01:52:31+00:00 buyer-side deal - our p2026-12-05T01:53:19+00:00 buyer-side de2026-12-05T01:54:48+00:00 buyer-side deal - our p2026-12-05T01:55:40+00:00 buyer-side de2026-12-05T01:56:56+00:00 buyer-side deal - our p2026-12-05T01:58:00+00:00 buyer-side de2026-12-05T01:59:05+00:00 buyer-side deal - our p2026-12-05T02:00:14+00:00 buyer-side de2026-12-05T02:01:23+00:00 buyer-side deal - our p2026-12-05T02:02:24+00:00 buyer-side de2026-12-05T02:03:33+00:00 buyer-side deal - our p2026-12-05T02:04:37+00:00 buyer-side de2026-12-05T02:05:43+00:00 buyer-side deal - our p2026-12-05T02:06:50+00:00 buyer-side de2026-12-05T02:08:09+00:00 buyer-side deal - our p2026-12-05T02:09:11+00:00 buyer-side de2026-12-05T02:10:22+00:00 buyer-side deal - our p2026-12-05T02:11:24+00:00 buyer-side de2026-12-05T02:12:36+00:00 buyer-side deal - our p2026-12-05T02:13:37+00:00 buyer-side de2026-12-05T02:14:49+00:00 buyer-side deal - our p2026-12-05T02:15:57+00:00 buyer-side de2026-12-05T02:17:01+00:00 buyer-side deal - our p2026-12-05T02:18:10+00:00 buyer-side de2026-12-05T02:19:10+00:00 buyer-side deal - our p2026-12-05T02:20:27+00:00 buyer-side de2026-12-05T02:21:27+00:00 buyer-side deal - our p2026-12-05T02:22:36+00:00 buyer-side de2026-12-05T02:23:40+00:00 buyer-side deal - our p2026-12-05T02:24:53+00:00 buyer-side de2026-12-05T02:25:48+00:00 buyer-side deal - our p2026-12-05T02:27:01+00:00 buyer-side de2026-12-05T02:27:57+00:00 buyer-side deal - our p2026-12-05T02:29:19+00:00 buyer-side de2026-12-05T02:30:06+00:00 buyer-side deal - our p2026-12-05T02:31:28+00:00 buyer-side de2026-12-05T02:32:27+00:00 buyer-side deal - our p2026-12-05T02:33:41+00:00 buyer-side de2026-12-05T02:34:52+00:00 buyer-side deal - our p2026-12-05T02:35:54+00:00 buyer-side de2026-12-05T02:37:05+00:00 buyer-side deal - our p2026-12-05T02:38:07+00:00 buyer-side de2026-12-05T02:39:18+00:00 buyer-side deal - our p2026-12-05T02:40:20+00:00 buyer-side de2026-12-05T02:41:34+00:00 buyer-side deal - our p2026-12-05T02:42:28+00:00 buyer-side de2026-12-05T02:43:47+00:00 buyer-side deal - our p2026-12-05T02:44:42+00:00 buyer-side de2026-12-05T02:46:05+00:00 buyer-side deal - our p2026-12-05T02:46:51+00:00 buyer-side de2026-12-05T02:48:18+00:00 buyer-side deal - our p2026-12-05T02:49:00+00:00 buyer-side de2026-12-05T02:50:26+00:00 buyer-side deal - our p2026-12-05T02:51:17+00:00 buyer-side de2026-12-05T02:52:39+00:00 buyer-side deal - our p2026-12-05T02:53:30+00:00 buyer-side de2026-12-05T02:54:49+00:00 buyer-side deal - our p2026-12-05T02:55:43+00:00 buyer-side de2026-12-05T02:56:58+00:00 buyer-side deal - our p2026-12-05T02:57:59+00:00 buyer-side de2026-12-05T02:59:15+00:00 buyer-side deal - our p2026-12-05T03:00:09+00:00 buyer-side de2026-12-05T03:01:35+00:00 buyer-side deal - our p2026-12-05T03:02:25+00:00 buyer-side de2026-12-05T03:03:45+00:00 buyer-side deal - our p2026-12-05T03:04:38+00:00 buyer-side de2026-12-05T03:05:57+00:00 buyer-side deal - our p2026-12-05T03:06:51+00:00 buyer-side de2026-12-05T03:08:06+00:00 buyer-side deal - our p2026-12-05T03:09:00+00:00 buyer-side de2026-12-05T03:10:14+00:00 buyer-side deal - our p2026-12-05T03:11:13+00:00 buyer-side de2026-12-05T03:12:27+00:00 buyer-side deal - our p2026-12-05T03:13:27+00:00 buyer-side de2026-12-05T03:14:40+00:00 buyer-side deal - our p2026-12-05T03:15:44+00:00 buyer-side de2026-12-05T03:16:53+00:00 buyer-side deal - our p2026-12-05T03:17:53+00:00 buyer-side de2026-12-05T03:19:01+00:00 buyer-side deal - our p2026-12-05T03:20:02+00:00 buyer-side de2026-12-05T03:21:14+00:00 buyer-side deal - our p2026-12-05T03:22:19+00:00 buyer-side de2026-12-05T03:23:23+00:00 buyer-side deal - our p2026-12-05T03:24:28+00:00 buyer-side de2026-12-05T03:25:33+00:00 buyer-side deal - our p2026-12-05T03:26:40+00:00 buyer-side deal - our party is the payer, not ours to fulfil"
+    "2026-12-05T00:28:31+00:00 buyer-side deal - our p2026-12-05T00:28:39+00:00 buyer-side de2026-12-05T00:30:41+00:00 buyer-side deal - our p2026-12-05T00:30:55+00:00 buyer-side de2026-12-05T00:32:54+00:00 buyer-side deal - our p2026-12-05T00:33:15+00:00 buyer-side de2026-12-05T00:35:03+00:00 buyer-side deal - our p2026-12-05T00:35:32+00:00 buyer-side de2026-12-05T00:37:20+00:00 buyer-side deal - our p2026-12-05T00:37:46+00:00 buyer-side de2026-12-05T00:39:29+00:00 buyer-side deal - our p2026-12-05T00:39:58+00:00 buyer-side de2026-12-05T00:41:50+00:00 buyer-side deal - our p2026-12-05T00:42:17+00:00 buyer-side de2026-12-05T00:44:07+00:00 buyer-side deal - our p2026-12-05T00:44:31+00:00 buyer-side de2026-12-05T00:46:17+00:00 buyer-side deal - our p2026-12-05T00:46:44+00:00 buyer-side de2026-12-05T00:48:30+00:00 buyer-side deal - our p2026-12-05T00:48:57+00:00 buyer-side de2026-12-05T00:50:47+00:00 buyer-side deal - our p2026-12-05T00:51:06+00:00 buyer-side de2026-12-05T00:52:56+00:00 buyer-side deal - our p2026-12-05T00:53:19+00:00 buyer-side de2026-12-05T00:55:08+00:00 buyer-side deal - our p2026-12-05T00:55:27+00:00 buyer-side de2026-12-05T00:57:22+00:00 buyer-side deal - our p2026-12-05T00:57:36+00:00 buyer-side de2026-12-05T00:59:32+00:00 buyer-side deal - our p2026-12-05T00:59:50+00:00 buyer-side de2026-12-05T01:01:46+00:00 buyer-side deal - our p2026-12-05T01:01:59+00:00 buyer-side de2026-12-05T01:03:55+00:00 buyer-side deal - our p2026-12-05T01:04:16+00:00 buyer-side de2026-12-05T01:06:08+00:00 buyer-side deal - our p2026-12-05T01:06:29+00:00 buyer-side de2026-12-05T01:08:19+00:00 buyer-side deal - our p2026-12-05T01:08:50+00:00 buyer-side de2026-12-05T01:10:36+00:00 buyer-side deal - our p2026-12-05T01:11:07+00:00 buyer-side de2026-12-05T01:12:49+00:00 buyer-side deal - our p2026-12-05T01:13:16+00:00 buyer-side de2026-12-05T01:14:58+00:00 buyer-side deal - our p2026-12-05T01:15:45+00:00 buyer-side de2026-12-05T01:17:10+00:00 buyer-side deal - our p2026-12-05T01:17:54+00:00 buyer-side de2026-12-05T01:19:21+00:00 buyer-side deal - our p2026-12-05T01:20:07+00:00 buyer-side de2026-12-05T01:21:30+00:00 buyer-side deal - our p2026-12-05T01:22:16+00:00 buyer-side de2026-12-05T01:23:39+00:00 buyer-side deal - our p2026-12-05T01:24:29+00:00 buyer-side de2026-12-05T01:25:59+00:00 buyer-side deal - our p2026-12-05T01:26:42+00:00 buyer-side de2026-12-05T01:28:13+00:00 buyer-side deal - our p2026-12-05T01:28:57+00:00 buyer-side de2026-12-05T01:30:38+00:00 buyer-side deal - our p2026-12-05T01:31:10+00:00 buyer-side de2026-12-05T01:32:47+00:00 buyer-side deal - our p2026-12-05T01:33:23+00:00 buyer-side de2026-12-05T01:34:55+00:00 buyer-side deal - our p2026-12-05T01:35:39+00:00 buyer-side de2026-12-05T01:37:08+00:00 buyer-side deal - our p2026-12-05T01:37:53+00:00 buyer-side de2026-12-05T01:39:17+00:00 buyer-side deal - our p2026-12-05T01:40:02+00:00 buyer-side de2026-12-05T01:41:29+00:00 buyer-side deal - our p2026-12-05T01:42:14+00:00 buyer-side de2026-12-05T01:43:48+00:00 buyer-side deal - our p2026-12-05T01:44:23+00:00 buyer-side de2026-12-05T01:46:00+00:00 buyer-side deal - our p2026-12-05T01:46:36+00:00 buyer-side de2026-12-05T01:48:09+00:00 buyer-side deal - our p2026-12-05T01:48:57+00:00 buyer-side de2026-12-05T01:50:22+00:00 buyer-side deal - our p2026-12-05T01:51:10+00:00 buyer-side de2026-12-05T01:52:31+00:00 buyer-side deal - our p2026-12-05T01:53:19+00:00 buyer-side de2026-12-05T01:54:48+00:00 buyer-side deal - our p2026-12-05T01:55:40+00:00 buyer-side de2026-12-05T01:56:56+00:00 buyer-side deal - our p2026-12-05T01:58:00+00:00 buyer-side de2026-12-05T01:59:05+00:00 buyer-side deal - our p2026-12-05T02:00:14+00:00 buyer-side de2026-12-05T02:01:23+00:00 buyer-side deal - our p2026-12-05T02:02:24+00:00 buyer-side de2026-12-05T02:03:33+00:00 buyer-side deal - our p2026-12-05T02:04:37+00:00 buyer-side de2026-12-05T02:05:43+00:00 buyer-side deal - our p2026-12-05T02:06:50+00:00 buyer-side de2026-12-05T02:08:09+00:00 buyer-side deal - our p2026-12-05T02:09:11+00:00 buyer-side de2026-12-05T02:10:22+00:00 buyer-side deal - our p2026-12-05T02:11:24+00:00 buyer-side de2026-12-05T02:12:36+00:00 buyer-side deal - our p2026-12-05T02:13:37+00:00 buyer-side de2026-12-05T02:14:49+00:00 buyer-side deal - our p2026-12-05T02:15:57+00:00 buyer-side de2026-12-05T02:17:01+00:00 buyer-side deal - our p2026-12-05T02:18:10+00:00 buyer-side de2026-12-05T02:19:10+00:00 buyer-side deal - our p2026-12-05T02:20:27+00:00 buyer-side de2026-12-05T02:21:27+00:00 buyer-side deal - our p2026-12-05T02:22:36+00:00 buyer-side de2026-12-05T02:23:40+00:00 buyer-side deal - our p2026-12-05T02:24:53+00:00 buyer-side de2026-12-05T02:25:48+00:00 buyer-side deal - our p2026-12-05T02:27:01+00:00 buyer-side de2026-12-05T02:27:57+00:00 buyer-side deal - our p2026-12-05T02:29:19+00:00 buyer-side de2026-12-05T02:30:06+00:00 buyer-side deal - our p2026-12-05T02:31:28+00:00 buyer-side de2026-12-05T02:32:27+00:00 buyer-side deal - our p2026-12-05T02:33:41+00:00 buyer-side de2026-12-05T02:34:52+00:00 buyer-side deal - our p2026-12-05T02:35:54+00:00 buyer-side de2026-12-05T02:37:05+00:00 buyer-side deal - our p2026-12-05T02:38:07+00:00 buyer-side de2026-12-05T02:39:18+00:00 buyer-side deal - our p2026-12-05T02:40:20+00:00 buyer-side de2026-12-05T02:41:34+00:00 buyer-side deal - our p2026-12-05T02:42:28+00:00 buyer-side de2026-12-05T02:43:47+00:00 buyer-side deal - our p2026-12-05T02:44:42+00:00 buyer-side de2026-12-05T02:46:05+00:00 buyer-side deal - our p2026-12-05T02:46:51+00:00 buyer-side de2026-12-05T02:48:18+00:00 buyer-side deal - our p2026-12-05T02:49:00+00:00 buyer-side de2026-12-05T02:50:26+00:00 buyer-side deal - our p2026-12-05T02:51:17+00:00 buyer-side de2026-12-05T02:52:39+00:00 buyer-side deal - our p2026-12-05T02:53:30+00:00 buyer-side de2026-12-05T02:54:49+00:00 buyer-side deal - our p2026-12-05T02:55:43+00:00 buyer-side de2026-12-05T02:56:58+00:00 buyer-side deal - our p2026-12-05T02:57:59+00:00 buyer-side de2026-12-05T02:59:15+00:00 buyer-side deal - our p2026-12-05T03:00:09+00:00 buyer-side de2026-12-05T03:01:35+00:00 buyer-side deal - our p2026-12-05T03:02:25+00:00 buyer-side de2026-12-05T03:03:45+00:00 buyer-side deal - our p2026-12-05T03:04:38+00:00 buyer-side de2026-12-05T03:05:57+00:00 buyer-side deal - our p2026-12-05T03:06:51+00:00 buyer-side de2026-12-05T03:08:06+00:00 buyer-side deal - our p2026-12-05T03:09:00+00:00 buyer-side de2026-12-05T03:10:14+00:00 buyer-side deal - our p2026-12-05T03:11:13+00:00 buyer-side de2026-12-05T03:12:27+00:00 buyer-side deal - our p2026-12-05T03:13:27+00:00 buyer-side de2026-12-05T03:14:40+00:00 buyer-side deal - our p2026-12-05T03:15:44+00:00 buyer-side de2026-12-05T03:16:53+00:00 buyer-side deal - our p2026-12-05T03:17:53+00:00 buyer-side de2026-12-05T03:19:01+00:00 buyer-side deal - our p2026-12-05T03:20:02+00:00 buyer-side de2026-12-05T03:21:14+00:00 buyer-side deal - our p2026-12-05T03:22:19+00:00 buyer-side de2026-12-05T03:23:23+00:00 buyer-side deal - our p2026-12-05T03:24:28+00:00 buyer-side de2026-12-05T03:25:33+00:00 buyer-side deal - our p2026-12-05T03:26:40+00:00 buyer-side deal - our party is the payer, not ours to fulfil",
+    "2026-12-05T09:28:43+00:00 reply watcher started",
+    "2026-12-05T09:28:54+00:00 buyer-side deal - our party is the payer, not ours to fulfil",
+    "2026-12-05T09:31:22+00:00 buyer-side deal - our party is the payer, not ours to fulfil"
    ]
   },
   {
@@ -803,15 +806,16 @@
    "purpose": "TermiX 挂机守护：托管在线+自动报价等买家下单（brief 下单到资金到位仅 31 秒）",
    "script": "D:/mcode/cash50/tools/scout/termix_watch_guard.py",
    "pids": [
-    26616
+    12252
    ],
-   "hb_age_s": 5.3,
-   "hb_at": "2026-12-05T09:28:40Z",
+   "hb_age_s": 29.8,
+   "hb_at": "2026-12-05T09:32:10Z",
    "hb_stale": false,
    "log_tail": [
-    "}",
-    "WAIT #1957 2026-12-05T03:27:03Z STATE_OK",
-    "WAIT no output in 8.8s"
+    "WAIT no output in 8.8s",
+    "WAIT #1 2026-12-05T09:28:40Z STATE_OK",
+    "12052",
+    "2026-12-05T09:28:40Z started quoter pid 11920"
    ]
   }
  ]
