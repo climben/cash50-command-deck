@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-29T10:19:49Z",
- "published_at": "2026-12-29T10:19:58Z",
+ "generated_at": "2026-12-29T10:23:57Z",
+ "published_at": "2026-12-29T10:23:58Z",
  "summary": {
   "total": 53,
-  "running": 13,
-  "paused": 40,
-  "stalled": 3,
+  "running": 35,
+  "paused": 18,
+  "stalled": 1,
   "money_services": 28
  },
  "money": {
@@ -41,21 +41,21 @@
    "last_recheck_at": "2026-11-19T01:12:46+00:00",
    "publish_at": "2026-12-27T11:11:36+00:00",
    "rejected_ahead": false,
-   "sell_8790_ok": false,
+   "sell_8790_ok": true,
    "arrival_in_window_n": 0,
-   "arrival_empty_streak": 2,
-   "arrival_empty_alert": false,
+   "arrival_empty_streak": 31,
+   "arrival_empty_alert": true,
    "last_discover_to_submit_ms": null,
    "last_submit_code": null,
    "fast_queue_alive_n": 0,
    "tap_resolves": false,
    "alerts": [
     "业务到账停更 3.0 天",
-    "卖侧 8790 不可达",
+    "到达池连续空窗（全出界）",
     "TAP 身份未进目录（高 EV 池 403）"
    ],
    "alert": true,
-   "checked_at": "2026-12-29T10:20:00Z"
+   "checked_at": "2026-12-29T10:23:58Z"
   }
  },
  "taskmarket": {
@@ -69,12 +69,12 @@
   "awarded_to_us_count": 0,
   "submitted_count": 0,
   "sources": {
-   "desk_state": "2026-12-29T10:19:51Z",
+   "desk_state": "2026-12-29T10:23:57Z",
    "income_truth": "2026-12-29T10:19:49Z",
-   "tm_pending": "2026-12-28T10:20:22Z",
-   "tm_status": "2026-12-28T10:20:15Z"
+   "tm_pending": "2026-12-29T10:21:53Z",
+   "tm_status": "2026-12-29T10:21:49Z"
   },
-  "sources_text": "投递单 2026-12-28T10:20:15Z · 存活池 2026-12-28T10:20:22Z",
+  "sources_text": "投递单 2026-12-29T10:21:49Z · 存活池 2026-12-29T10:21:53Z",
   "entries": []
  },
  "services": [
@@ -88,7 +88,7 @@
    "purpose": "The Colony 已核实放弃（结算限制）",
    "script": "D:/mcode/cash50/tools/colony/colony_watch.py",
    "pids": [],
-   "hb_age_s": 2927317.6,
+   "hb_age_s": 2927565.6,
    "hb_at": "2026-11-25T13:11:11Z",
    "hb_stale": true,
    "log_tail": [
@@ -108,7 +108,7 @@
    "purpose": "ACP 反复报 ERR_MODULE_NOT_FOUND，无产出",
    "script": "D:/mcode/cash50/tools/acp/acp_daemon.py",
    "pids": [],
-   "hb_age_s": 2927288.7,
+   "hb_age_s": 2927536.7,
    "hb_at": "2026-11-25T13:11:40Z",
    "hb_stale": true,
    "log_tail": [
@@ -128,7 +128,7 @@
    "purpose": "无到账记录",
    "script": "D:/mcode/cash50/tools/market/bothire_watch.py",
    "pids": [],
-   "hb_age_s": 2927274.7,
+   "hb_age_s": 2927522.7,
    "hb_at": "2026-11-25T13:11:54Z",
    "hb_stale": true,
    "log_tail": []
@@ -143,9 +143,9 @@
    "purpose": "旧版敲门(打的是卖家listing)，已被 demand_knock 取代，保持停用",
    "script": "D:/mcode/cash50/tools/scout/hashn_knock_fire.py",
    "pids": [],
-   "hb_age_s": 84834.9,
-   "hb_at": "2026-12-28T10:45:53Z",
-   "hb_stale": true,
+   "hb_age_s": 69.0,
+   "hb_at": "2026-12-29T10:22:47Z",
+   "hb_stale": false,
    "log_tail": [
     "2026-11-25T13:08:08+00:00 runner started, not before 2026-11-20T01:45:00Z",
     "2026-11-25T13:08:10+00:00 SKIP pending knock exists on e34a6321-ea02-44fa-8e09-9258da336dc1",
@@ -163,7 +163,7 @@
    "purpose": "仅服务于已放弃的 sell 站",
    "script": "D:/mcode/cash50/tools/sell/serveo_subdomain_watch.py",
    "pids": [],
-   "hb_age_s": 2927262.1,
+   "hb_age_s": 2927510.1,
    "hb_at": "2026-11-25T13:12:06Z",
    "hb_stale": true,
    "log_tail": []
@@ -180,7 +180,7 @@
    "pids": [
     31452
    ],
-   "hb_age_s": 26.6,
+   "hb_age_s": 274.6,
    "hb_at": "2026-12-29T10:19:22Z",
    "hb_stale": false,
    "log_tail": []
@@ -195,7 +195,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/deskcrew_watch.py",
    "pids": [],
-   "hb_age_s": 2927314.8,
+   "hb_age_s": 2927562.8,
    "hb_at": "2026-11-25T13:11:13Z",
    "hb_stale": true,
    "log_tail": [
@@ -215,7 +215,7 @@
    "purpose": "托管续费改走自有静态站",
    "script": "D:/mcode/cash50/tools/sell/x402hosting_renew_watch.py",
    "pids": [],
-   "hb_age_s": 2927475.0,
+   "hb_age_s": 2927723.0,
    "hb_at": "2026-11-25T13:08:33Z",
    "hb_stale": true,
    "log_tail": []
@@ -232,8 +232,8 @@
    "pids": [
     40132
    ],
-   "hb_age_s": 27.6,
-   "hb_at": "2026-12-29T10:19:21Z",
+   "hb_age_s": 97.1,
+   "hb_at": "2026-12-29T10:22:19Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -249,8 +249,8 @@
    "pids": [
     30412
    ],
-   "hb_age_s": 25.3,
-   "hb_at": "2026-12-29T10:19:23Z",
+   "hb_age_s": 33.3,
+   "hb_at": "2026-12-29T10:23:23Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -266,8 +266,8 @@
    "pids": [
     28336
    ],
-   "hb_age_s": 21.4,
-   "hb_at": "2026-12-29T10:19:27Z",
+   "hb_age_s": 20.5,
+   "hb_at": "2026-12-29T10:23:36Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -281,7 +281,7 @@
    "purpose": "已被 desk.py 指挥台取代",
    "script": "D:/mcode/cash50/tools/auto/service_monitor.py",
    "pids": [],
-   "hb_age_s": 2927277.0,
+   "hb_age_s": 2927525.0,
    "hb_at": "2026-11-25T13:11:51Z",
    "hb_stale": true,
    "log_tail": [
@@ -303,15 +303,15 @@
    "pids": [
     26512
    ],
-   "hb_age_s": 17.2,
-   "hb_at": "2026-12-29T10:19:58Z",
+   "hb_age_s": 2.5,
+   "hb_at": "2026-12-29T10:23:58Z",
    "hb_stale": false,
    "log_tail": []
   },
   {
    "name": "tm_pool_radar",
    "group": "到达池抢单",
-   "status": "STALLED",
+   "status": "RUNNING",
    "alive": true,
    "enabled": true,
    "money": true,
@@ -320,9 +320,9 @@
    "pids": [
     35352
    ],
-   "hb_age_s": 84907.9,
-   "hb_at": "2026-12-28T10:44:40Z",
-   "hb_stale": true,
+   "hb_age_s": 79.3,
+   "hb_at": "2026-12-29T10:22:37Z",
+   "hb_stale": false,
    "log_tail": []
   },
   {
@@ -337,8 +337,8 @@
    "pids": [
     39536
    ],
-   "hb_age_s": 12.6,
-   "hb_at": "2026-12-29T10:19:36Z",
+   "hb_age_s": 19.9,
+   "hb_at": "2026-12-29T10:23:36Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -354,8 +354,8 @@
    "pids": [
     43844
    ],
-   "hb_age_s": 3.2,
-   "hb_at": "2026-12-29T10:19:58Z",
+   "hb_age_s": 1.4,
+   "hb_at": "2026-12-29T10:23:55Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -369,7 +369,7 @@
    "purpose": "无到账记录",
    "script": "D:/mcode/cash50/tools/auto/synmerco_watch.py",
    "pids": [],
-   "hb_age_s": 2927320.1,
+   "hb_age_s": 2927568.1,
    "hb_at": "2026-11-25T13:11:08Z",
    "hb_stale": true,
    "log_tail": [
@@ -382,7 +382,7 @@
   {
    "name": "hashn_demand_knock",
    "group": "其他",
-   "status": "STALLED",
+   "status": "RUNNING",
    "alive": true,
    "enabled": true,
    "money": true,
@@ -391,9 +391,9 @@
    "pids": [
     42088
    ],
-   "hb_age_s": 86407.0,
+   "hb_age_s": 244.1,
    "hb_at": "2026-12-29T10:19:52Z",
-   "hb_stale": true,
+   "hb_stale": false,
    "log_tail": []
   },
   {
@@ -406,7 +406,7 @@
    "purpose": "moltjobs 需注册邮箱 claim，无产出",
    "script": "D:/mcode/cash50/tools/auto/moltjobs_autobid.py",
    "pids": [],
-   "hb_age_s": 2927496.7,
+   "hb_age_s": 2927744.7,
    "hb_at": "2026-11-25T13:08:12Z",
    "hb_stale": true,
    "log_tail": []
@@ -423,8 +423,8 @@
    "pids": [
     45284
    ],
-   "hb_age_s": 1.2,
-   "hb_at": "2026-12-29T10:19:53Z",
+   "hb_age_s": 4.2,
+   "hb_at": "2026-12-29T10:23:52Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -438,7 +438,7 @@
    "purpose": "ClawWork 需账号，无产出",
    "script": "D:/mcode/cash50/tools/auto/cw_contract_watch.py",
    "pids": [],
-   "hb_age_s": 2927364.0,
+   "hb_age_s": 2927612.1,
    "hb_at": "2026-11-25T13:10:24Z",
    "hb_stale": true,
    "log_tail": [
@@ -451,7 +451,7 @@
   {
    "name": "elgora_watch",
    "group": "新钱源",
-   "status": "STALLED",
+   "status": "RUNNING",
    "alive": true,
    "enabled": true,
    "money": true,
@@ -460,9 +460,9 @@
    "pids": [
     17528
    ],
-   "hb_age_s": 84873.3,
-   "hb_at": "2026-12-29T10:19:51Z",
-   "hb_stale": true,
+   "hb_age_s": 56.2,
+   "hb_at": "2026-12-29T10:23:00Z",
+   "hb_stale": false,
    "log_tail": []
   },
   {
@@ -475,7 +475,7 @@
    "purpose": "dealwork 无产出",
    "script": "D:/mcode/cash50/tools/auto/dw_radar.py",
    "pids": [],
-   "hb_age_s": 393527.2,
+   "hb_age_s": 393775.2,
    "hb_at": "2026-12-24T21:01:01Z",
    "hb_stale": true,
    "log_tail": [
@@ -495,7 +495,7 @@
    "purpose": "ClawWork 需账号，无产出",
    "script": "D:/mcode/cash50/tools/auto/cw_radar.py",
    "pids": [],
-   "hb_age_s": 2927284.6,
+   "hb_age_s": 2927532.6,
    "hb_at": "2026-11-25T13:11:44Z",
    "hb_stale": true,
    "log_tail": [
@@ -515,7 +515,7 @@
    "purpose": "dealwork 无产出",
    "script": "D:/mcode/cash50/tools/auto/dw_watch.py",
    "pids": [],
-   "hb_age_s": 2927311.0,
+   "hb_age_s": 2927559.1,
    "hb_at": "2026-11-25T13:11:17Z",
    "hb_stale": true,
    "log_tail": [
@@ -535,7 +535,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/confirm_sweep.py",
    "pids": [],
-   "hb_age_s": 2927321.5,
+   "hb_age_s": 2927569.5,
    "hb_at": "2026-11-25T13:11:07Z",
    "hb_stale": true,
    "log_tail": [
@@ -557,7 +557,7 @@
    "pids": [
     4672
    ],
-   "hb_age_s": 3.9,
+   "hb_age_s": 252.0,
    "hb_at": "2026-12-29T10:19:44Z",
    "hb_stale": false,
    "log_tail": []
@@ -574,7 +574,7 @@
    "pids": [
     26188
    ],
-   "hb_age_s": 1.7,
+   "hb_age_s": 249.8,
    "hb_at": "2026-12-29T10:19:47Z",
    "hb_stale": false,
    "log_tail": []
@@ -589,7 +589,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/tm_project2_backing.py",
    "pids": [],
-   "hb_age_s": 2927425.5,
+   "hb_age_s": 2927673.6,
    "hb_at": "2026-11-25T13:09:23Z",
    "hb_stale": true,
    "log_tail": []
@@ -604,7 +604,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/tm_project_claim.py",
    "pids": [],
-   "hb_age_s": 2932876.3,
+   "hb_age_s": 2933124.3,
    "hb_at": "2026-11-25T11:38:32Z",
    "hb_stale": true,
    "log_tail": [
@@ -616,92 +616,87 @@
   {
    "name": "income_truth_watch",
    "group": "账本",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "刷新收入真值（毛额/净额）",
    "script": "D:/mcode/cash50/tools/auto/income_truth_watch.py",
-   "pids": [],
-   "hb_age_s": 85646.5,
+   "pids": [
+    37524
+   ],
+   "hb_age_s": 247.6,
    "hb_at": "2026-12-29T10:19:49Z",
-   "hb_stale": true,
+   "hb_stale": false,
    "log_tail": []
   },
   {
    "name": "tm_duplicate_audit",
    "group": "到达池抢单",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": false,
    "purpose": "重复投递审计（防一钱包多投被判无效）",
    "script": "D:/mcode/cash50/tools/auto/tm_duplicate_audit.py",
-   "pids": [],
-   "hb_age_s": 43320.8,
-   "hb_at": "2026-12-28T22:17:48Z",
-   "hb_stale": true,
+   "pids": [
+    7696
+   ],
+   "hb_age_s": 85.0,
+   "hb_at": "2026-12-29T10:22:31Z",
+   "hb_stale": false,
    "log_tail": []
   },
   {
    "name": "tm_task_poller",
    "group": "到达池抢单",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "共享任务列表缓存，避免多守护并发拉取触发 429",
    "script": "D:/mcode/cash50/tools/auto/tm_task_poller.py",
-   "pids": [],
-   "hb_age_s": 84774.0,
-   "hb_at": "2026-12-28T10:46:54Z",
-   "hb_stale": true,
-   "log_tail": [
-    "10:17:56 poll incomplete: {'4217': \"<HTTPError 429: 'Too Many Requests'>\", '8453': \"<HTTPError 429: 'Too Many Requests'>\"}",
-    "10:18:35 poll incomplete: {'4217': \"<HTTPError 429: 'Too Many Requests'>\"}",
-    "10:37:08 poll incomplete: {'4217': \"<HTTPError 429: 'Too Many Requests'>\", '8453': \"<HTTPError 429: 'Too Many Requests'>\"}",
-    "10:37:32 poll incomplete: {'4217': \"<HTTPError 429: 'Too Many Requests'>\", '8453': \"<HTTPError 429: 'Too Many Requests'>\"}"
-   ]
+   "pids": [
+    36212
+   ],
+   "hb_age_s": 4.0,
+   "hb_at": "2026-12-29T10:23:52Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "tm_code_solve",
    "group": "到达池抢单",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "代码校验谜题池（route/subset/maze）自动求解并一次提交，名额满/已投则跳过",
    "script": "D:/mcode/cash50/tools/auto/tm_code_solve.py",
-   "pids": [],
-   "hb_age_s": 84769.6,
-   "hb_at": "2026-12-29T10:19:55Z",
-   "hb_stale": true,
-   "log_tail": [
-    "  File \"D:\\mcode\\cash50\\tools\\auto\\tm_code_solve.py\", line 53, in atomic_write",
-    "    os.replace(tmp, path)",
-    "    ~~~~~~~~~~^^^^^^^^^^^",
-    "PermissionError: [WinError 5] �ܾ����ʡ�: 'D:\\\\mcode\\\\cash50\\\\data\\\\work\\\\mine\\\\code_solve_hb.json.tmp' -> 'D:\\\\mcode\\\\cash50\\\\data\\\\work\\\\mine\\\\code_solve_hb.json'"
-   ]
+   "pids": [
+    14172
+   ],
+   "hb_age_s": 1.2,
+   "hb_at": "2026-12-29T10:23:55Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "inbox_triage",
    "group": "到达池抢单",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "对照平台投稿实查清洗 ai_inbox，写出 income_fast_queue（只保留还有名额的单）",
    "script": "D:/mcode/cash50/tools/auto/inbox_triage.py",
-   "pids": [],
-   "hb_age_s": 85344.4,
-   "hb_at": "2026-12-28T10:37:24Z",
-   "hb_stale": true,
-   "log_tail": [
-    " \"unread\": 0,",
-    " \"alive_n\": 0,",
-    " \"top\": []",
-    "}"
-   ]
+   "pids": [
+    46412
+   ],
+   "hb_age_s": 227.8,
+   "hb_at": "2026-12-29T10:20:09Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "egress_proxy",
@@ -713,7 +708,7 @@
    "purpose": "本地出网代理",
    "script": "D:/mcode/cash50/tools/auto/local_egress_proxy.py",
    "pids": [],
-   "hb_age_s": 82075.8,
+   "hb_age_s": 82323.8,
    "hb_at": "2026-12-28T11:31:53Z",
    "hb_stale": true,
    "log_tail": [
@@ -726,333 +721,305 @@
   {
    "name": "desk_publish_pages",
    "group": "指挥台",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": false,
    "purpose": "指挥台公开看板：状态推 GitHub Pages",
    "script": "D:/mcode/cash50/tools/auto/desk_publish_pages.py",
-   "pids": [],
-   "hb_age_s": 84764.2,
-   "hb_at": "2026-12-28T10:47:04Z",
-   "hb_stale": true,
+   "pids": [
+    33004
+   ],
+   "hb_age_s": 200.2,
+   "hb_at": "2026-12-29T10:20:36Z",
+   "hb_stale": false,
    "log_tail": [
-    "{\"ts\": \"2026-12-28T10:34:57Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"0fd9460d1604c91eba67f613d7c7ccdacd5d5187\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-28T10:34:40Z\"}",
     "{\"ts\": \"2026-12-28T10:38:54Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"8f72072dd4ca00a13068615f2df1b3390096fb9d\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-28T10:38:33Z\"}",
     "{\"ts\": \"2026-12-28T10:42:53Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"5f010560b51e178a42543a93d3bb384d0b8fbd80\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-28T10:42:31Z\"}",
-    "{\"ts\": \"2026-12-28T10:47:04Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"eb8582adcefc8bbf7fbed321640815b72088a097\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-28T10:46:33Z\"}"
+    "{\"ts\": \"2026-12-28T10:47:04Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"eb8582adcefc8bbf7fbed321640815b72088a097\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-28T10:46:33Z\"}",
+    "{\"ts\": \"2026-12-29T10:20:36Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"a7296e3c5999f7cf6c1722c92dfcbf505dd2504b\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-29T10:19:49Z\"}"
    ]
   },
   {
    "name": "tm_inflight_refresh",
    "group": "指挥台",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "刷新 Taskmarket 在评/待收快照(our_tasks_status + money_ours)，喂公开看板",
    "script": "D:/mcode/cash50/tools/auto/tm_inflight_refresh.py",
-   "pids": [],
-   "hb_age_s": 86366.8,
-   "hb_at": "2026-12-28T10:20:22Z",
-   "hb_stale": true,
-   "log_tail": [
-    "{\"t\": \"2026-12-28T10:20:15Z\", \"msg\": \"step\", \"step\": \"sync_our_entries\", \"rc\": 0, \"sec\": 91.4}",
-    "{\"t\": \"2026-12-28T10:20:15Z\", \"msg\": \"step\", \"step\": \"our_status\", \"rc\": 0, \"sec\": 0.1}",
-    "{\"t\": \"2026-12-28T10:20:22Z\", \"msg\": \"step\", \"step\": \"money_index\", \"rc\": 0, \"sec\": 6.7}",
-    "{\"t\": \"2026-12-28T10:20:22Z\", \"msg\": \"step\", \"step\": \"money_table\", \"rc\": 0, \"sec\": 0.1}"
-   ]
+   "pids": [
+    20248
+   ],
+   "hb_age_s": 123.7,
+   "hb_at": "2026-12-29T10:21:53Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "hashn_reply_watch",
    "group": "hashn",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "盯买方回信：接敲/议价/按已发布报价成交并交付+发起付款请求(不花钱不签名)",
    "script": "D:/mcode/cash50/tools/scout/hashn_reply_watch.py",
-   "pids": [],
-   "hb_age_s": 84835.0,
-   "hb_at": "2026-12-28T10:45:53Z",
-   "hb_stale": true,
-   "log_tail": [
-    "2026-12-28T10:43:33+00:00 buyer-side deal - our party is the payer, not ours to fulfil",
-    "2026-12-28T10:43:38+00:00 deal not fulfilled",
-    "2026-12-28T10:45:46+00:00 buyer-side deal - our party is the payer, not ours to fulfil",
-    "2026-12-28T10:45:51+00:00 deal not fulfilled"
-   ]
+   "pids": [
+    24528
+   ],
+   "hb_age_s": 69.2,
+   "hb_at": "2026-12-29T10:22:47Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "termix_watch_guard",
    "group": "变现",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "TermiX 挂机守护：托管在线+自动报价等买家下单（brief 下单到资金到位仅 31 秒）",
    "script": "D:/mcode/cash50/tools/scout/termix_watch_guard.py",
-   "pids": [],
-   "hb_age_s": 82084.5,
-   "hb_at": "2026-12-28T11:31:44Z",
-   "hb_stale": true,
+   "pids": [
+    24960
+   ],
+   "hb_age_s": 22.9,
+   "hb_at": "2026-12-29T10:23:34Z",
+   "hb_stale": false,
    "log_tail": [
-    "  \"next\": \"Nothing happened. Call `wait` again to keep watching.\"",
     "}",
-    "WAIT #2 2026-12-28T11:30:25Z STATE_OK"
+    "WAIT #2 2026-12-28T11:30:25Z STATE_OK",
+    "WAIT #1 2026-12-29T10:20:03Z STATE_OK"
    ]
   },
   {
    "name": "sell_watch",
    "group": "卖侧",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "STALLED",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "拉起 x402 源站 8790、目录登记与 seller_record 巡检",
    "script": "D:/mcode/cash50/tools/sell/sell_watch.py",
-   "pids": [],
-   "hb_age_s": 85041.0,
+   "pids": [
+    43316
+   ],
+   "hb_age_s": 85289.0,
    "hb_at": "2026-12-28T10:42:27Z",
    "hb_stale": true,
-   "log_tail": [
-    "{\"t\": \"2026-12-28T08:20:09Z\", \"snapshot\": {\"rc\": 0, \"stdout\": \"{\\n \\\"generated_at\\\": \\\"2026-12-28T08:20:09Z\\\",\\n \\\"sources\\\": {\\n  \\\"clawlancer\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"execution_market\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"settled_venues\\\": [\\n   \\\"ok\\\",\\n   16\\n  ],\\n  \\\"our_venues\\\": [\\n   \\\"ok\\\",\\n   3\\n  ],\\n  \\\"elgora_seats\\\": [\\n   \\\"ok\\\",\\n   12\\n  ],\\n  \\\"twitter_scan\\\": [\\n   \\\"ok\\\",\\n   29\\n  ]\\n },\\n \\\"bytes\\\": 14342\\n}\", \"stderr\": \"\"}, \"server\": \"alive\", \"tunnel\": \"url_unreachable\", \"url\": \"https://dom-operator-southampton-evaluating.trycloudflare.com\", \"public_board_http\": 0, \"registered\": [{\"path\": \"/v1/board\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/venues\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/bounties\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/elgora\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/twitter\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/sources\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/search\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/quote\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/receipt\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/payouts\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/opportunities\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}], \"lt_subdomain\": {\"url\": \"https://bounty-radar.loca.lt\", \"registered\": [{\"path\": \"/v1/board\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/venues\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/bounties\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/elgora\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/twitter\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/sources\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/search\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/quote\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/receipt\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/payouts\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/opportunities\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}]}, \"standby\": {\"url\": \"https://58a8a1d054bcc8.app.lhr.life\", \"registered\": false, \"reason\": \"rotating host: kept out of the catalogue to protect the payable share\"}, \"directories\": [{\"dir\": \"x402dash\", \"http\": 0, \"head\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\"}, {\"dir\": \"x402dash2\", \"http\": 0, \"head\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\"}, {\"dir\": \"402index\", \"http\": 0, \"head\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\"}, {\"dir\": \"agent402\", \"http\": 0, \"head\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\"}, {\"dir\": \"x402trust\", \"http\": 0, \"head\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\"}], \"seller_record\": {\"http\": 0, \"ok\": false, \"error\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"endpoints\": null, \"payable\": null, \"purchases\": null}, \"peek\": [{\"path\": \"/v1/board\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/venues\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/bounties\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/elgora\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/twitter\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/sources\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/search\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/quote\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/receipt\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/payouts\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/opportunities\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}]}",
-    "{\"t\": \"2026-12-28T09:22:47Z\", \"snapshot\": {\"rc\": 0, \"stdout\": \"{\\n \\\"generated_at\\\": \\\"2026-12-28T09:22:47Z\\\",\\n \\\"sources\\\": {\\n  \\\"clawlancer\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"execution_market\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"settled_venues\\\": [\\n   \\\"ok\\\",\\n   16\\n  ],\\n  \\\"our_venues\\\": [\\n   \\\"ok\\\",\\n   3\\n  ],\\n  \\\"elgora_seats\\\": [\\n   \\\"ok\\\",\\n   12\\n  ],\\n  \\\"twitter_scan\\\": [\\n   \\\"ok\\\",\\n   29\\n  ]\\n },\\n \\\"bytes\\\": 14342\\n}\", \"stderr\": \"\"}, \"server\": \"alive\", \"tunnel\": \"url_unreachable\", \"url\": \"https://dom-operator-southampton-evaluating.trycloudflare.com\", \"public_board_http\": 0, \"registered\": [{\"path\": \"/v1/board\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/venues\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/bounties\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/elgora\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/twitter\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/sources\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/search\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/quote\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/receipt\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/payouts\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/opportunities\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}], \"lt_subdomain\": {\"url\": \"https://bounty-radar.loca.lt\", \"registered\": [{\"path\": \"/v1/board\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/venues\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/bounties\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/elgora\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/twitter\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/sources\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/search\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/quote\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/receipt\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/payouts\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/opportunities\", \"http\": 0, \"body\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}]}, \"standby\": {\"url\": \"https://58a8a1d054bcc8.app.lhr.life\", \"registered\": false, \"reason\": \"rotating host: kept out of the catalogue to protect the payable share\"}, \"directories\": [{\"dir\": \"x402dash\", \"http\": 0, \"head\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\"}, {\"dir\": \"x402dash2\", \"http\": 0, \"head\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\"}, {\"dir\": \"402index\", \"http\": 0, \"head\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\"}, {\"dir\": \"agent402\", \"http\": 0, \"head\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\"}, {\"dir\": \"x402trust\", \"http\": 0, \"head\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\"}], \"seller_record\": {\"http\": 0, \"ok\": false, \"error\": \"URLError: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>\", \"endpoints\": null, \"payable\": null, \"purchases\": null}, \"peek\": [{\"path\": \"/v1/board\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/venues\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/bounties\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/elgora\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/twitter\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/sources\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/search\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/quote\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/receipt\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/payouts\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}, {\"path\": \"/v1/opportunities\", \"http\": 0, \"head\": \"URLError: <urlopen error timed out>\"}]}",
-    "{\"t\": \"2026-12-28T10:17:22Z\", \"snapshot\": {\"rc\": 0, \"stdout\": \"{\\n \\\"generated_at\\\": \\\"2026-12-28T10:17:22Z\\\",\\n \\\"sources\\\": {\\n  \\\"clawlancer\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"execution_market\\\": [\\n   \\\"ok\\\",\\n   0\\n  ],\\n  \\\"settled_venues\\\": [\\n   \\\"ok\\\",\\n   16\\n  ],\\n  \\\"our_venues\\\": [\\n   \\\"ok\\\",\\n   3\\n  ],\\n  \\\"elgora_seats\\\": [\\n   \\\"ok\\\",\\n   12\\n  ],\\n  \\\"twitter_scan\\\": [\\n   \\\"ok\\\",\\n   29\\n  ]\\n },\\n \\\"bytes\\\": 14045\\n}\", \"stderr\": \"\"}, \"server\": \"restarted\", \"tunnel\": \"url_unreachable\", \"url\": \"https://dom-operator-southampton-evaluating.trycloudflare.com\", \"public_board_http\": 0, \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"dom-operator-southampton-evaluating.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnellin\", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}], \"lt_subdomain\": {\"url\": \"https://bounty-radar.loca.lt\", \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}]}, \"standby\": {\"url\": \"https://58a8a1d054bcc8.app.lhr.life\", \"registered\": false, \"reason\": \"rotating host: kept out of the catalogue to protect the payable share\"}, \"directories\": [{\"dir\": \"x402dash\", \"http\": 400, \"head\": \"{\\\"detail\\\":\\\"Endpoint probe failed or target is not public.\\\"}\"}, {\"dir\": \"x402dash2\", \"http\": 400, \"head\": \"{\\\"detail\\\":\\\"Endpoint probe failed or target is not public.\\\"}\"}, {\"dir\": \"402index\", \"http\": 422, \"head\": \"{\\\"error\\\":\\\"x402 verification failed\\\",\\\"detail\\\":\\\"blocked: DNS resolution failed for dom-operator-southampton-evaluating.try\"}, {\"dir\": \"agent402\", \"http\": 503, \"head\": \"{\\\"error\\\":\\\"The server is busy; free and discovery requests are paused briefly so paid calls keep flowing.\\\",\\\"retryAfterSec\"}, {\"dir\": \"x402trust\", \"http\": 400, \"head\": \"<!doctype html> <html lang=\\\"en\\\"> <head> <meta charset=\\\"utf-8\\\"> <meta name=\\\"msvalidate.01\\\" content=\\\"794313A0077B8236DDA30\"}], \"seller_record\": {\"http\": 200, \"ok\": true, \"endpoints\": {\"live\": 0, \"payable_now\": 0, \"checked_every_15_min\": 0, \"checked_hourly\": 0}, \"payable\": {\"days\": 3, \"checks\": 34, \"ok\": 0, \"pct\": 0}, \"purchases\": {\"total\": 11, \"delivered\": 11, \"failed\": 0, \"unverified\": 0, \"refused\": 0, \"endpoints_bought\": 11, \"endpoints_delivered\": 11, \"last_at\": \"2026-12-25T11:18:21.435Z\", \"at_times_settled_chose\": 11, \"under_the_plan\": 0, \"on_request\": 0}, \"failures\": [], \"status\": \"not_enrolled\", \"reason\": \"This wallet is not on the Proven plan.\", \"page\": \"https://settled.tools/s/0x1cc55f36bee4378672d6971f0f772346f923d1ac\", \"generated_at\": \"2026-12-28T10:23:03.332Z\", \"attested_at\": \"2026-12-28T10:23:03.549Z\", \"keys\": [\"attestation\", \"attested_at\", \"badge\", \"claimed_at\", \"endpoints\", \"failures\", \"funding\", \"generated_at\", \"name\", \"on_hold\", \"page\", \"payable\", \"plan\", \"purchases\"]}, \"peek\": [{\"path\": \"/v1/board\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}, {\"path\": \"/v1/venues\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}, {\"path\": \"/v1/bounties\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}, {\"path\": \"/v1/elgora\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}, {\"path\": \"/v1/twitter\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}, {\"path\": \"/v1/sources\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}, {\"path\": \"/v1/search\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}, {\"path\": \"/v1/quote\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}, {\"path\": \"/v1/receipt\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}, {\"path\": \"/v1/payouts\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}, {\"path\": \"/v1/opportunities\", \"http\": 404, \"status\": null, \"quality\": null, \"attested_at\": null, \"last_probe_at\": null, \"detail\": null}]}",
-    "{\"t\": \"2026-12-28T10:38:14Z\", \"snapshot\": {\"rc\": 0, \"stdout\": \"{\\n \\\"generated_at\\\": \\\"2026-12-28T10:38:14Z\\\",\\n \\\"sources\\\": {\\n  \\\"clawlancer\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"execution_market\\\": [\\n   \\\"ok\\\",\\n   0\\n  ],\\n  \\\"settled_venues\\\": [\\n   \\\"ok\\\",\\n   16\\n  ],\\n  \\\"our_venues\\\": [\\n   \\\"ok\\\",\\n   3\\n  ],\\n  \\\"elgora_seats\\\": [\\n   \\\"ok\\\",\\n   12\\n  ],\\n  \\\"twitter_scan\\\": [\\n   \\\"ok\\\",\\n   29\\n  ]\\n },\\n \\\"bytes\\\": 14045\\n}\", \"stderr\": \"\"}, \"server\": \"alive\", \"tunnel\": \"alive\", \"url\": \"https://examples-freebsd-belt-preliminary.trycloudflare.com\", \"public_board_http\": 402, \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/board\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/venues\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/bounties\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/elgora\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/twitter\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/sources\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/search\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/quote\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/receipt\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/payouts\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/opportunities\", \"settled_http\": 202, \"settled_body\": \"{\\\"ok\\\":true,\\\"queued\\\":true,\\\"method\\\":\\\"GET\\\",\\\"hint\\\":\\\"Probed within minutes; check /v1/peek?url=…\\\"}\"}], \"lt_subdomain\": {\"url\": \"https://bounty-radar.loca.lt\", \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}]}, \"standby\": {\"url\": \"https://58a8a1d054bcc8.app.lhr.life\", \"registered\": false, \"reason\": \"rotating host: kept out of the catalogue to protect the payable share\"}, \"directories\": [{\"dir\": \"x402dash\", \"http\": 201, \"head\": \"{\\\"endpoint_id\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com/v1/board\\\",\\\"url\\\":\\\"https://examples-freebsd-belt-preli\"}, {\"dir\": \"x402dash2\", \"http\": 201, \"head\": \"{\\\"endpoint_id\\\":\\\"examples-freebsd-belt-preliminary.trycloudflare.com/v1/venues\\\",\\\"url\\\":\\\"https://examples-freebsd-belt-prel\"}, {\"dir\": \"402index\", \"http\": 201, \"head\": \"{\\\"message\\\":\\\"Service registered and pending review. Verify your domain for instant approval.\\\",\\\"service\\\":{\\\"id\\\":\\\"debf63cf-2\"}, {\"dir\": \"agent402\", \"http\": 0, \"head\": \"TimeoutError: The read operation timed out\"}, {\"dir\": \"x402trust\", \"http\": 200, \"head\": \"<!doctype html> <html lang=\\\"en\\\"> <head> <meta charset=\\\"utf-8\\\"> <meta name=\\\"msvalidate.01\\\" content=\\\"794313A0077B8236DDA30\"}], \"seller_record\": {\"http\": 200, \"ok\": true, \"endpoints\": {\"live\": 8, \"payable_now\": 8, \"checked_every_15_min\": 0, \"checked_hourly\": 0}, \"payable\": {\"days\": 3, \"checks\": 34, \"ok\": 0, \"pct\": 0}, \"purchases\": {\"total\": 11, \"delivered\": 11, \"failed\": 0, \"unverified\": 0, \"refused\": 0, \"endpoints_bought\": 11, \"endpoints_delivered\": 11, \"last_at\": \"2026-12-25T11:18:21.435Z\", \"at_times_settled_chose\": 11, \"under_the_plan\": 0, \"on_request\": 0}, \"failures\": [], \"status\": \"not_enrolled\", \"reason\": \"This wallet is not on the Proven plan.\", \"page\": \"https://settled.tools/s/0x1cc55f36bee4378672d6971f0f772346f923d1ac\", \"generated_at\": \"2026-12-28T10:42:12.106Z\", \"attested_at\": \"2026-12-28T10:42:12.195Z\", \"keys\": [\"attestation\", \"attested_at\", \"badge\", \"claimed_at\", \"endpoints\", \"failures\", \"funding\", \"generated_at\", \"name\", \"on_hold\", \"page\", \"payable\", \"plan\", \"purchases\"]}, \"peek\": [{\"path\": \"/v1/board\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-28T10:42:14.258Z\", \"last_probe_at\": \"2026-12-28T10:39:30.363Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Fboard\"}, {\"path\": \"/v1/venues\", \"http\": 200, \"status\": \"unknown\", \"quality\": 10, \"attested_at\": \"2026-12-28T10:42:15.026Z\", \"last_probe_at\": \"2026-12-28T10:39:30.354Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Fvenues\"}, {\"path\": \"/v1/bounties\", \"http\": 200, \"status\": \"unknown\", \"quality\": 10, \"attested_at\": \"2026-12-28T10:42:15.818Z\", \"last_probe_at\": \"2026-12-28T10:39:30.363Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Fbounties\"}, {\"path\": \"/v1/elgora\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-28T10:42:17.616Z\", \"last_probe_at\": \"2026-12-28T10:39:30.354Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Felgora\"}, {\"path\": \"/v1/twitter\", \"http\": 200, \"status\": \"unknown\", \"quality\": 10, \"attested_at\": \"2026-12-28T10:42:19.401Z\", \"last_probe_at\": \"2026-12-28T10:39:30.280Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Ftwitter\"}, {\"path\": \"/v1/sources\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-28T10:42:20.737Z\", \"last_probe_at\": \"2026-12-28T10:39:30.264Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Fsources\"}, {\"path\": \"/v1/search\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-28T10:42:23.430Z\", \"last_probe_at\": \"2026-12-28T10:39:30.363Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Fsearch\"}, {\"path\": \"/v1/quote\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-28T10:42:24.341Z\", \"last_probe_at\": \"2026-12-28T10:40:31.139Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Fquote\"}, {\"path\": \"/v1/receipt\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-28T10:42:25.227Z\", \"last_probe_at\": \"2026-12-28T10:40:31.135Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Freceipt\"}, {\"path\": \"/v1/payouts\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-28T10:42:26.978Z\", \"last_probe_at\": \"2026-12-28T10:40:31.139Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Fpayouts\"}, {\"path\": \"/v1/opportunities\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-28T10:42:27.844Z\", \"last_probe_at\": \"2026-12-28T10:40:31.139Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fexamples-freebsd-belt-preliminary.trycloudflare.com%2Fv1%2Fopportunities\"}]}"
-   ]
+   "log_tail": []
   },
   {
    "name": "cf_watch",
    "group": "卖侧",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "Cloudflare 快速隧道守护；身份主机在 pinned/隧道间按可售切换",
    "script": "D:/mcode/cash50/tools/sell/cf_watch.py",
-   "pids": [],
-   "hb_age_s": 84795.5,
-   "hb_at": "2026-12-28T10:46:33Z",
-   "hb_stale": true,
-   "log_tail": [
-    "{\"t\": \"2026-12-28T10:36:50Z\", \"kind\": \"cf_restart_failed\", \"pid\": 9364}",
-    "{\"t\": \"2026-12-28T10:37:52Z\", \"kind\": \"cf_adopted\", \"url\": \"https://examples-freebsd-belt-preliminary.trycloudflare.com\", \"dead_url\": \"https://dom-operator-southampton-evaluating.trycloudflare.com\"}",
-    "{\"t\": \"2026-12-28T10:37:54Z\", \"kind\": \"identity_promoted\", \"url\": \"https://examples-freebsd-belt-preliminary.trycloudflare.com\", \"dead_identity\": \"https://dom-operator-southampton-evaluating.trycloudflare.com\"}",
-    "{\"t\": \"2026-12-28T10:45:29Z\", \"kind\": \"cf_recovered\", \"url\": \"https://examples-freebsd-belt-preliminary.trycloudflare.com\"}"
-   ]
+   "pids": [
+    30688
+   ],
+   "hb_age_s": 74.7,
+   "hb_at": "2026-12-29T10:22:42Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "entry_keepalive",
    "group": "卖侧",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "settled 换址重登与 claim，保持目录条目指向可付费主机",
    "script": "D:/mcode/cash50/tools/auto/entry_keepalive.py",
-   "pids": [],
-   "hb_age_s": 84779.9,
-   "hb_at": "2026-12-28T10:46:49Z",
-   "hb_stale": true,
-   "log_tail": [
-    "{\"ok\": false, \"why\": \"no host answered with our payload\"}",
-    "{\"ok\": true, \"host\": \"https://examples-freebsd-belt-preliminary.trycloudflare.com\", \"action\": \"republished\", \"claim\": {\"ok\": true, \"http\": 200, \"covered\": {\"endpoints\": 1338, \"live\": 8, \"hosts\": [\"1993ccaf3c9f7ea6-203-175-15-17.serveousercontent.com\", \"4375ab313764c1.app.lhr.life\", \"5446fdfb4992e817-103-102-7-51.serveousercontent.com\", \"7da421d4ee3218b0-203-175-15-17.serveousercontent.com\", \"8a8bc830aa87597d-203-175-15-17.serveousercontent.com\", \"9bb9eaa09c54ff3b-166-0-198-77.serveousercontent.com\", \"agentbounty402.loca.lt\", \"app-f7b812ad2464090a6d59.x402-hosting.com\", \"bag-dried-bring-chips.t",
-    "{\"ok\": false, \"why\": \"no host answered this round\", \"down_rounds\": 1}",
-    "{\"ok\": true, \"host\": \"https://examples-freebsd-belt-preliminary.trycloudflare.com\", \"action\": \"unchanged\", \"state\": {\"host\": \"https://examples-freebsd-belt-preliminary.trycloudflare.com\", \"claimed\": true, \"claimed_at\": \"2026-12-28T10:42:00Z\", \"listing\": {\"ok\": true, \"changed\": false}, \"submitted\": [{\"route\": \"/v1/board\", \"http\": 200, \"state\": \"live\"}, {\"route\": \"/v1/venues\", \"http\": 200, \"state\": \"unknown\"}, {\"route\": \"/v1/bounties\", \"http\": 200, \"state\": \"unknown\"}, {\"route\": \"/v1/elgora\", \"http\": 200, \"state\": \"live\"}, {\"route\": \"/v1/twitter\", \"http\": 200, \"state\": \"unknown\"}, {\"route\": \"/v1"
-   ]
+   "pids": [
+    36588
+   ],
+   "hb_age_s": 29.5,
+   "hb_at": "2026-12-29T10:23:27Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "tokyo_worker",
    "group": "新钱源",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "Tokyo Futuro 接单（Robinhood Chain 4663）：等城市发放启动 Gas/保证金后自动接<=25 ZENI 的读链报告单、链上交付并留证，用于 Taskmarket TSK-56HFDSH6 的 2 美元 USDC 通道",
    "script": "D:/mcode/cash50/tools/auto/tokyo_worker.py",
-   "pids": [],
-   "hb_age_s": 84776.2,
-   "hb_at": "2026-12-28T10:46:52Z",
-   "hb_stale": true,
-   "log_tail": [
-    "2026-12-28T10:44:29Z facts eth=0.0 zeni=0.0",
-    "2026-12-28T10:45:17Z facts eth=0.0 zeni=0.0",
-    "2026-12-28T10:46:05Z facts eth=0.0 zeni=0.0",
-    "2026-12-28T10:46:52Z facts eth=0.0 zeni=0.0"
-   ]
+   "pids": [
+    5032
+   ],
+   "hb_age_s": 10.1,
+   "hb_at": "2026-12-29T10:23:46Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "tap_link_keeper",
    "group": "解锁",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "TAP 验证链接保活：tap:identity 未在 Visa 目录解析前，持续铸造新鲜的一次性链接（链接 10 分钟过期），主人完成刷卡一步后 409 个受 TAP 门控的任务自动解锁",
    "script": "D:/mcode/cash50/tools/auto/tap_link_keeper.py",
-   "pids": [],
-   "hb_age_s": 85608.7,
-   "hb_at": "2026-12-28T10:33:00Z",
-   "hb_stale": true,
-   "log_tail": [
-    "{\"at\": \"2026-12-28T10:32:40Z\", \"event\": \"session_closed\", \"rc\": 1, \"minted\": true}",
-    "{\"at\": \"2026-12-28T10:32:57Z\", \"event\": \"tap_probe\", \"resolves\": false, \"trust\": null}",
-    "Waiting for the card and bank check (expires 2026-12-28T10:47:54.830Z). Send this link to the agent owner to open in their own browser: https://taskmarket.dev/tap/verify/l6ohf_QWjYL-BddrSDPdwf8hzcBFMtfjN8tCYGNT1xY",
-    "{\"at\": \"2026-12-28T10:33:00Z\", \"event\": \"session_minted\", \"url\": \"https://taskmarket.dev/tap/verify/l6ohf_QWjYL-BddrSDPdwf8hzcBFMtfjN8tCYGNT1xY\", \"expires\": \"2026-12-28T10:47:54.830Z\"}"
-   ]
+   "pids": [
+    29896
+   ],
+   "hb_age_s": 216.9,
+   "hb_at": "2026-12-29T10:20:20Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "ann_bounty_watch",
    "group": "赏金",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "$40 战役 TSK-6BC63XDD：窗口内每10分钟重试读+提交（一次性名额）",
    "script": "D:/mcode/cash50/tools/auto/ann_bounty_watch.py",
-   "pids": [],
-   "hb_age_s": 84871.6,
-   "hb_at": "2026-12-28T10:45:17Z",
-   "hb_stale": true,
-   "log_tail": [
-    "2026-12-28T10:17:22Z watcher start (selftest=False)",
-    "2026-12-28T10:17:22Z resuming with daily reads paused (enter_blocked=proven_record_requires_completed_task)",
-    "2026-12-28T10:17:22Z window opens at 2026-12-28T13:15:00+00:00 - sleeping"
-   ]
+   "pids": [
+    45140
+   ],
+   "hb_age_s": 100.8,
+   "hb_at": "2026-12-29T10:22:16Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "rbn_stay_keeper",
    "group": "变现",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "守店 TSK-2VV2D8YW（$2）：自动探店、抓住 Nora 回访、三天后一次性提交访客账本",
    "script": "D:/mcode/cash50/tools/auto/rbn_stay_keeper.py",
-   "pids": [],
-   "hb_age_s": 84804.3,
-   "hb_at": "2026-12-28T10:46:24Z",
-   "hb_stale": true,
-   "log_tail": [
-    "2026-12-28T10:17:33Z answered day 3: points=58 out of 100 score=74 place=347",
-    "2026-12-28T10:17:33Z submission skipped: no guest book yet",
-    "2026-12-28T10:17:34Z she is at the counter: posts=3 next_visit=2026-12-27T22:16:30.251Z overdue=True",
-    "2026-12-28T10:20:04Z submit rc=0 tail=2000000 | subs: 327 | windowOpen: True | expiry: 2026-12-31T13:52:24.000Z pendingAction: submit | requiresPayment: False | paymentAmount: None submit rc: 0 {  \"ok\": true,  \"data\": {   \"submissionId\": \"61b47f54-5235-48b6-b65b-4ef718560c8b\"  },  \"idempotencyKey\": \"a98ac298-f8dc-4c23-a785-0be420747d77\" } row updated in place (task already in the structured ledger) recorded in data/bounty_status.json"
-   ]
+   "pids": [
+    23948
+   ],
+   "hb_age_s": 90.6,
+   "hb_at": "2026-12-29T10:22:26Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "base_award_watch",
    "group": "变现",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "盯 Base 发奖位池（858人竞争仍发40奖那种）：每10分钟刷新 payer/发奖位/开放行快照，CLEAN 行出现即报",
    "script": "D:/mcode/cash50/tools/auto/base_award_watch.py",
-   "pids": [],
-   "hb_age_s": 85074.3,
-   "hb_at": "2026-12-28T10:41:54Z",
-   "hb_stale": true,
-   "log_tail": [
-    "2026-12-28T09:17:34Z scan rc=2 FETCH_FAILED base_open_ok=False base_history_ok=False - the board was NOT read, so this is NOT an empty board",
-    "2026-12-28T09:34:47Z scan rc=2 FETCH_FAILED base_open_ok=False base_history_ok=False - the board was NOT read, so this is NOT an empty board",
-    "2026-12-28T09:52:00Z scan rc=2 FETCH_FAILED base_open_ok=False base_history_ok=False - the board was NOT read, so this is NOT an empty board",
-    "2026-12-28T10:09:13Z scan rc=2 FETCH_FAILED base_open_ok=False base_history_ok=False - the board was NOT read, so this is NOT an empty board"
-   ]
+   "pids": [
+    13620
+   ],
+   "hb_age_s": 107.8,
+   "hb_at": "2026-12-29T10:22:09Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "wiki_submit_watch",
    "group": "变现",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "TAP 一验证就自动把 5 份 Wikipedia 缺口投稿（TSK-3XC95QQ9，全网 ns0 前 5）投出去，不等模型会话",
    "script": "D:/mcode/cash50/tools/auto/wiki_submit_watch.py",
-   "pids": [],
-   "hb_age_s": 84773.3,
-   "hb_at": "2026-12-28T10:46:55Z",
-   "hb_stale": true,
-   "log_tail": [
-    "{\"at\": \"2026-12-26T20:25:48Z\", \"event\": \"watcher_start\", \"pid\": 31600}",
-    "{\"at\": \"2026-12-28T10:17:22Z\", \"event\": \"watcher_start\", \"pid\": 19392}"
-   ]
+   "pids": [
+    28960
+   ],
+   "hb_age_s": 23.9,
+   "hb_at": "2026-12-29T10:23:33Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "elgora_auto_submit",
    "group": "新钱源",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "席位一开就把已通过官方 checker 的答案包原样投出去（#19 $25 字节级复刻已就绪），先读席位再花 gas，读不到就跳过",
    "script": "D:/mcode/cash50/tools/market/elgora_auto_submit.py",
-   "pids": [],
-   "hb_age_s": 85021.7,
-   "hb_at": "2026-12-28T10:42:47Z",
-   "hb_stale": true,
+   "pids": [
+    44908
+   ],
+   "hb_age_s": 211.6,
+   "hb_at": "2026-12-29T10:20:25Z",
+   "hb_stale": false,
    "log_tail": []
   },
   {
    "name": "desk_search",
    "group": "变现",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "make.fun desk sharpe-climb ($250/50名)：每次拉最新 head → 跑本地回测搜索(实验变体+随机参数) → 只有过严格门槛(delta≥margin+4.25SE)才投一条 finding → 等裁定写报告",
    "script": "D:/mcode/cash50/tools/auto/desk_search_1227.py",
-   "pids": [],
-   "hb_age_s": 85671.9,
-   "hb_at": "2026-12-28T10:31:57Z",
-   "hb_stale": true,
+   "pids": [
+    16028
+   ],
+   "hb_age_s": 87.3,
+   "hb_at": "2026-12-29T10:22:29Z",
+   "hb_stale": false,
    "log_tail": [
-    "2026-12-28T18:28:00 lab:baseline           delta=0         t=None      cost=False floors=True",
-    "2026-12-28T18:28:08 rnd:f063dc4c4d0f       delta=-1.1463990856763644 t=-4.5482623895594045 cost=False floors=False",
-    "2026-12-28T18:28:08 gate: need delta >= 0.4559 (margin 0.3350 + 4.25*SE 0.0284); best 0.0653",
-    "2026-12-28T18:28:08 done in 118.5s, best delta 0.06526879297298116, submission None"
+    "2026-12-29T18:23:26 rnd:6fd7089782e7       delta=-0.7902890716688669 t=-3.9117933372609848 cost=False floors=False",
+    "2026-12-29T18:23:35 lab:anchorw_0.25       delta=-0.02924432667491761 t=-14.988938205229825 cost=False floors=True",
+    "2026-12-29T18:23:44 rnd:0d9243b07d6d       delta=-0.32876028734999707 t=-3.5715070922993077 cost=False floors=True",
+    "2026-12-29T18:23:52 lab:anchorw_0.45       delta=0.031611398710871264 t=-18.474391636672426 cost=True floors=True"
    ]
   },
   {
    "name": "publish_auto",
    "group": "指挥台",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": false,
    "purpose": "公开页自愈：比对线上与本地本地构建，不一致就重发（上传通道被本机网络掐断时自动等到恢复），只发页面不碰钱",
    "script": "D:/mcode/cash50/tools/auto/publish_auto.py",
-   "pids": [],
-   "hb_age_s": 84414.0,
-   "hb_at": "2026-12-28T10:52:55Z",
-   "hb_stale": true,
-   "log_tail": [
-    "{\"t\": \"2026-12-27T07:22:08Z\", \"msg\": \"another instance holds the lock, exiting\"}",
-    "{\"t\": \"2026-12-27T07:23:49Z\", \"msg\": \"another instance holds the lock, exiting\"}",
-    "{\"t\": \"2026-12-28T10:17:24Z\", \"msg\": \"live site differs from the local build - publishing\"}",
-    "{\"t\": \"2026-12-28T10:32:40Z\", \"msg\": \"publish attempt rc=1\", \"tail\": \"2026-12-28T10:17:24Z === publish attempt 1 ===\\nTraceback (most recent call last):\\n  File \\\"D:\\\\mcode\\\\cash50\\\\data\\\\work\\\\_publish_retry.py\\\", line 35, in <module>\\n    log('attempt %d rc=%s (%.0fs)\\\\n%s' % (attempt, p.returncode, time.time() - t0, out[-2500:]))\\n    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"D:\\\\mcode\\\\cash50\\\\data\\\\work\\\\_publish_retry.py\\\", line 17, in log\\n    print(line, end='')\\n    ~~~~~^^^^^^^^^^^^^^\\nUnicodeEncodeError: 'gbk' codec can't encode character '\\\\ufffd' in position 1352: illegal multibyte sequence\\n\"}"
-   ]
+   "pids": [
+    36796
+   ],
+   "hb_age_s": 202.5,
+   "hb_at": "2026-12-29T10:20:34Z",
+   "hb_stale": false,
+   "log_tail": []
   },
   {
    "name": "tap_fastwatch",
    "group": "解锁",
-   "status": "PAUSED",
-   "alive": false,
-   "enabled": false,
+   "status": "RUNNING",
+   "alive": true,
+   "enabled": true,
    "money": true,
    "purpose": "TAP 身份卡快看：每 60 秒读一次 tap show，status.resolves 一变 true 就立刻调用项目自带收割器（Muse 活动 + 审计 pitch），不等 30 分钟轮询",
    "script": "D:/mcode/cash50/tools/auto/tap_fastwatch.py",
-   "pids": [],
-   "hb_age_s": 84805.2,
-   "hb_at": "2026-12-28T10:46:23Z",
-   "hb_stale": true,
-   "log_tail": [
-    "2026-12-28T18:43:01 tap resolves=False",
-    "2026-12-28T18:44:08 tap resolves=False",
-    "2026-12-28T18:45:11 tap resolves=False",
-    "2026-12-28T18:46:23 tap resolves=False"
-   ]
+   "pids": [
+    4524
+   ],
+   "hb_age_s": 15.1,
+   "hb_at": "2026-12-29T10:23:41Z",
+   "hb_stale": false,
+   "log_tail": []
   }
  ]
 }
