@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T14:31:50Z",
- "published_at": "2026-12-30T14:31:52Z",
+ "generated_at": "2026-12-30T14:35:47Z",
+ "published_at": "2026-12-30T14:35:52Z",
  "summary": {
   "total": 55,
   "running": 32,
@@ -14,7 +14,7 @@
   "outflow_usdc": 3.285582,
   "goal_usdc": 100.0,
   "gap_to_100_usdc": 92.817982,
-  "generated_at": "2026-12-30T14:19:56Z",
+  "generated_at": "2026-12-30T14:34:56Z",
   "source": "tx_ledger_publish.json",
   "method": "链上真值来自已核链的成交台账 data/work/tx_ledger/tx_ledger_publish.json（每条腿带 time_utc / chain_verified / amount_matches_chain，并用余额对账自证完整）；分类规则同本脚本 CLASSIFY 口径：内部划转/自有资金跨链/用户注资转换/跨链损耗一律不计收入，Taskmarket 提交费计支出。台账缺失时退回本脚本自扫链。",
   "received_gross_usdc": 10.4676,
@@ -38,12 +38,12 @@
    "days_since_last_income": 0.1,
    "last_income_at": "2026-12-30T13:18:53+00:00",
    "last_chain_receipt_at": "2026-12-30T13:18:53+00:00",
-   "last_recheck_at": "2026-12-18T12:18:05+00:00",
+   "last_recheck_at": null,
    "publish_at": "2026-12-30T14:30:54+00:00",
    "rejected_ahead": false,
    "sell_8790_ok": true,
    "arrival_in_window_n": 0,
-   "arrival_empty_streak": 6696,
+   "arrival_empty_streak": 6733,
    "arrival_empty_alert": true,
    "last_discover_to_submit_ms": null,
    "last_submit_code": null,
@@ -54,7 +54,7 @@
     "TAP 身份未进目录（高 EV 池 403）"
    ],
    "alert": true,
-   "checked_at": "2026-12-30T14:31:52Z"
+   "checked_at": "2026-12-30T14:35:52Z"
   }
  },
  "taskmarket": {
@@ -68,8 +68,8 @@
   "awarded_to_us_count": 0,
   "submitted_count": 0,
   "sources": {
-   "desk_state": "2026-12-30T14:31:50Z",
-   "income_truth": "2026-12-30T14:19:56Z",
+   "desk_state": "2026-12-30T14:35:47Z",
+   "income_truth": "2026-12-30T14:34:56Z",
    "tm_pending": "2026-12-30T14:19:11Z",
    "tm_status": "2026-12-30T14:19:04Z"
   },
@@ -87,7 +87,7 @@
    "purpose": "The Colony 已核实放弃（结算限制）",
    "script": "D:/mcode/cash50/tools/colony/colony_watch.py",
    "pids": [],
-   "hb_age_s": 3028838.7,
+   "hb_age_s": 3029075.8,
    "hb_at": "2026-11-25T13:11:11Z",
    "hb_stale": true,
    "log_tail": [
@@ -107,7 +107,7 @@
    "purpose": "ACP 反复报 ERR_MODULE_NOT_FOUND，无产出",
    "script": "D:/mcode/cash50/tools/acp/acp_daemon.py",
    "pids": [],
-   "hb_age_s": 3028809.8,
+   "hb_age_s": 3029046.9,
    "hb_at": "2026-11-25T13:11:40Z",
    "hb_stale": true,
    "log_tail": [
@@ -127,7 +127,7 @@
    "purpose": "无到账记录",
    "script": "D:/mcode/cash50/tools/market/bothire_watch.py",
    "pids": [],
-   "hb_age_s": 3028795.8,
+   "hb_age_s": 3029032.9,
    "hb_at": "2026-11-25T13:11:54Z",
    "hb_stale": true,
    "log_tail": []
@@ -162,7 +162,7 @@
    "purpose": "仅服务于已放弃的 sell 站",
    "script": "D:/mcode/cash50/tools/sell/serveo_subdomain_watch.py",
    "pids": [],
-   "hb_age_s": 3028783.2,
+   "hb_age_s": 3029020.3,
    "hb_at": "2026-11-25T13:12:06Z",
    "hb_stale": true,
    "log_tail": []
@@ -179,7 +179,7 @@
    "pids": [
     31452
    ],
-   "hb_age_s": 32.9,
+   "hb_age_s": 270.1,
    "hb_at": "2026-12-30T14:31:17Z",
    "hb_stale": false,
    "log_tail": []
@@ -194,7 +194,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/deskcrew_watch.py",
    "pids": [],
-   "hb_age_s": 3028835.9,
+   "hb_age_s": 3029073.1,
    "hb_at": "2026-11-25T13:11:13Z",
    "hb_stale": true,
    "log_tail": [
@@ -214,7 +214,7 @@
    "purpose": "托管续费改走自有静态站",
    "script": "D:/mcode/cash50/tools/sell/x402hosting_renew_watch.py",
    "pids": [],
-   "hb_age_s": 3028996.1,
+   "hb_age_s": 3029233.2,
    "hb_at": "2026-11-25T13:08:33Z",
    "hb_stale": true,
    "log_tail": []
@@ -231,8 +231,8 @@
    "pids": [
     40132
    ],
-   "hb_age_s": 99.5,
-   "hb_at": "2026-12-30T14:30:10Z",
+   "hb_age_s": 216.7,
+   "hb_at": "2026-12-30T14:32:10Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -248,8 +248,8 @@
    "pids": [
     30412
    ],
-   "hb_age_s": 31.1,
-   "hb_at": "2026-12-30T14:31:18Z",
+   "hb_age_s": 28.2,
+   "hb_at": "2026-12-30T14:35:18Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -265,8 +265,8 @@
    "pids": [
     28336
    ],
-   "hb_age_s": 10.8,
-   "hb_at": "2026-12-30T14:31:39Z",
+   "hb_age_s": 50.2,
+   "hb_at": "2026-12-30T14:34:56Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -280,7 +280,7 @@
    "purpose": "已被 desk.py 指挥台取代",
    "script": "D:/mcode/cash50/tools/auto/service_monitor.py",
    "pids": [],
-   "hb_age_s": 3028798.1,
+   "hb_age_s": 3029035.2,
    "hb_at": "2026-11-25T13:11:51Z",
    "hb_stale": true,
    "log_tail": [
@@ -302,8 +302,8 @@
    "pids": [
     26512
    ],
-   "hb_age_s": 27.0,
-   "hb_at": "2026-12-30T14:31:22Z",
+   "hb_age_s": 24.1,
+   "hb_at": "2026-12-30T14:35:23Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -319,8 +319,8 @@
    "pids": [
     35352
    ],
-   "hb_age_s": 171.3,
-   "hb_at": "2026-12-30T14:28:58Z",
+   "hb_age_s": 46.7,
+   "hb_at": "2026-12-30T14:35:00Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -336,8 +336,8 @@
    "pids": [
     39536
    ],
-   "hb_age_s": 41.2,
-   "hb_at": "2026-12-30T14:31:08Z",
+   "hb_age_s": 38.2,
+   "hb_at": "2026-12-30T14:35:08Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -353,8 +353,8 @@
    "pids": [
     43844
    ],
-   "hb_age_s": 0.7,
-   "hb_at": "2026-12-30T14:31:49Z",
+   "hb_age_s": 2.3,
+   "hb_at": "2026-12-30T14:35:52Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -368,7 +368,7 @@
    "purpose": "无到账记录",
    "script": "D:/mcode/cash50/tools/auto/synmerco_watch.py",
    "pids": [],
-   "hb_age_s": 3028841.2,
+   "hb_age_s": 3029078.4,
    "hb_at": "2026-11-25T13:11:08Z",
    "hb_stale": true,
    "log_tail": [
@@ -390,8 +390,8 @@
    "pids": [
     42088
    ],
-   "hb_age_s": 1600.7,
-   "hb_at": "2026-12-30T14:05:09Z",
+   "hb_age_s": 23.0,
+   "hb_at": "2026-12-30T14:35:24Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -405,7 +405,7 @@
    "purpose": "moltjobs 需注册邮箱 claim，无产出",
    "script": "D:/mcode/cash50/tools/auto/moltjobs_autobid.py",
    "pids": [],
-   "hb_age_s": 3029017.7,
+   "hb_age_s": 3029254.9,
    "hb_at": "2026-11-25T13:08:12Z",
    "hb_stale": true,
    "log_tail": []
@@ -422,8 +422,8 @@
    "pids": [
     45284
    ],
-   "hb_age_s": 1.0,
-   "hb_at": "2026-12-30T14:31:48Z",
+   "hb_age_s": 3.9,
+   "hb_at": "2026-12-30T14:35:49Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -437,7 +437,7 @@
    "purpose": "ClawWork 需账号，无产出",
    "script": "D:/mcode/cash50/tools/auto/cw_contract_watch.py",
    "pids": [],
-   "hb_age_s": 3028885.1,
+   "hb_age_s": 3029122.3,
    "hb_at": "2026-11-25T13:10:24Z",
    "hb_stale": true,
    "log_tail": [
@@ -459,8 +459,8 @@
    "pids": [
     17528
    ],
-   "hb_age_s": 102.1,
-   "hb_at": "2026-12-30T14:30:07Z",
+   "hb_age_s": 150.7,
+   "hb_at": "2026-12-30T14:33:16Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -474,7 +474,7 @@
    "purpose": "dealwork 无产出",
    "script": "D:/mcode/cash50/tools/auto/dw_radar.py",
    "pids": [],
-   "hb_age_s": 495048.3,
+   "hb_age_s": 495285.5,
    "hb_at": "2026-12-24T21:01:01Z",
    "hb_stale": true,
    "log_tail": [
@@ -494,7 +494,7 @@
    "purpose": "ClawWork 需账号，无产出",
    "script": "D:/mcode/cash50/tools/auto/cw_radar.py",
    "pids": [],
-   "hb_age_s": 3028805.7,
+   "hb_age_s": 3029042.8,
    "hb_at": "2026-11-25T13:11:44Z",
    "hb_stale": true,
    "log_tail": [
@@ -514,7 +514,7 @@
    "purpose": "dealwork 无产出",
    "script": "D:/mcode/cash50/tools/auto/dw_watch.py",
    "pids": [],
-   "hb_age_s": 3028832.1,
+   "hb_age_s": 3029069.3,
    "hb_at": "2026-11-25T13:11:17Z",
    "hb_stale": true,
    "log_tail": [
@@ -534,7 +534,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/confirm_sweep.py",
    "pids": [],
-   "hb_age_s": 3028842.5,
+   "hb_age_s": 3029079.7,
    "hb_at": "2026-11-25T13:11:07Z",
    "hb_stale": true,
    "log_tail": [
@@ -556,8 +556,8 @@
    "pids": [
     4672
    ],
-   "hb_age_s": 378.9,
-   "hb_at": "2026-12-30T14:25:31Z",
+   "hb_age_s": 16.0,
+   "hb_at": "2026-12-30T14:35:31Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -573,7 +573,7 @@
    "pids": [
     26188
    ],
-   "hb_age_s": 55.8,
+   "hb_age_s": 293.0,
    "hb_at": "2026-12-30T14:30:54Z",
    "hb_stale": false,
    "log_tail": []
@@ -588,7 +588,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/tm_project2_backing.py",
    "pids": [],
-   "hb_age_s": 3028946.6,
+   "hb_age_s": 3029183.8,
    "hb_at": "2026-11-25T13:09:23Z",
    "hb_stale": true,
    "log_tail": []
@@ -603,7 +603,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/tm_project_claim.py",
    "pids": [],
-   "hb_age_s": 3034397.4,
+   "hb_age_s": 3034634.5,
    "hb_at": "2026-11-25T11:38:32Z",
    "hb_stale": true,
    "log_tail": [
@@ -624,8 +624,8 @@
    "pids": [
     37524
    ],
-   "hb_age_s": 713.2,
-   "hb_at": "2026-12-30T14:19:56Z",
+   "hb_age_s": 50.3,
+   "hb_at": "2026-12-30T14:34:56Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -641,7 +641,7 @@
    "pids": [
     7696
    ],
-   "hb_age_s": 3338.3,
+   "hb_age_s": 3575.5,
    "hb_at": "2026-12-30T13:36:11Z",
    "hb_stale": false,
    "log_tail": []
@@ -658,8 +658,8 @@
    "pids": [
     36212
    ],
-   "hb_age_s": 1.7,
-   "hb_at": "2026-12-30T14:31:48Z",
+   "hb_age_s": 9.9,
+   "hb_at": "2026-12-30T14:35:47Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -675,8 +675,8 @@
    "pids": [
     14172
    ],
-   "hb_age_s": 14.6,
-   "hb_at": "2026-12-30T14:31:35Z",
+   "hb_age_s": 11.7,
+   "hb_at": "2026-12-30T14:35:35Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -692,7 +692,7 @@
    "pids": [
     46412
    ],
-   "hb_age_s": 164.5,
+   "hb_age_s": 401.6,
    "hb_at": "2026-12-30T14:29:05Z",
    "hb_stale": false,
    "log_tail": []
@@ -707,7 +707,7 @@
    "purpose": "本地出网代理",
    "script": "D:/mcode/cash50/tools/auto/local_egress_proxy.py",
    "pids": [],
-   "hb_age_s": 183596.8,
+   "hb_age_s": 183834.0,
    "hb_at": "2026-12-28T11:31:53Z",
    "hb_stale": true,
    "log_tail": [
@@ -729,14 +729,14 @@
    "pids": [
     33004
    ],
-   "hb_age_s": 189.8,
-   "hb_at": "2026-12-30T14:28:40Z",
+   "hb_age_s": 186.3,
+   "hb_at": "2026-12-30T14:32:40Z",
    "hb_stale": false,
    "log_tail": [
-    "{\"ts\": \"2026-12-30T14:16:42Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"183b5abba04106e98f75e79471be8e8ca0d5e7b4\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-30T14:15:52Z\"}",
     "{\"ts\": \"2026-12-30T14:20:21Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"e592931a34e2ab707596c6ce6516b5e6f24f6686\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-30T14:19:49Z\"}",
     "{\"ts\": \"2026-12-30T14:24:29Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"c88ead3ab88b21388c5ad831d55c325693607ade\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-30T14:23:47Z\"}",
-    "{\"ts\": \"2026-12-30T14:28:40Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"c39150447c134586502c2a3b795351ee999b5a85\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-30T14:27:44Z\"}"
+    "{\"ts\": \"2026-12-30T14:28:40Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"c39150447c134586502c2a3b795351ee999b5a85\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-30T14:27:44Z\"}",
+    "{\"ts\": \"2026-12-30T14:32:40Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"aa1e4b2e9765da18cb05312931d9451393c920b5\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2026-12-30T14:31:50Z\"}"
    ]
   },
   {
@@ -751,7 +751,7 @@
    "pids": [
     20248
    ],
-   "hb_age_s": 759.0,
+   "hb_age_s": 996.1,
    "hb_at": "2026-12-30T14:19:11Z",
    "hb_stale": false,
    "log_tail": []
@@ -768,8 +768,8 @@
    "pids": [
     2604
    ],
-   "hb_age_s": 47.6,
-   "hb_at": "2026-12-30T14:31:02Z",
+   "hb_age_s": 111.6,
+   "hb_at": "2026-12-30T14:33:55Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -785,13 +785,13 @@
    "pids": [
     24960
    ],
-   "hb_age_s": 28.6,
-   "hb_at": "2026-12-30T14:31:51Z",
+   "hb_age_s": 25.6,
+   "hb_at": "2026-12-30T14:35:51Z",
    "hb_stale": false,
    "log_tail": [
     "  \"next\": \"Nothing happened. Call `wait` again to keep watching.\"",
     "}",
-    "WAIT #320 2026-12-30T14:27:48Z STATE_OK"
+    "WAIT #321 2026-12-30T14:33:13Z STATE_OK"
    ]
   },
   {
@@ -806,14 +806,14 @@
    "pids": [
     43316
    ],
-   "hb_age_s": 1027.3,
-   "hb_at": "2026-12-30T14:14:42Z",
+   "hb_age_s": 84.8,
+   "hb_at": "2026-12-30T14:34:22Z",
    "hb_stale": false,
    "log_tail": [
-    "{\"t\": \"2026-12-30T13:07:25Z\", \"snapshot\": {\"rc\": 0, \"stdout\": \"{\\n \\\"generated_at\\\": \\\"2026-12-30T13:07:26Z\\\",\\n \\\"sources\\\": {\\n  \\\"clawlancer\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"execution_market\\\": [\\n   \\\"ok\\\",\\n   0\\n  ],\\n  \\\"settled_venues\\\": [\\n   \\\"ok\\\",\\n   16\\n  ],\\n  \\\"our_venues\\\": [\\n   \\\"ok\\\",\\n   3\\n  ],\\n  \\\"elgora_seats\\\": [\\n   \\\"ok\\\",\\n   12\\n  ],\\n  \\\"twitter_scan\\\": [\\n   \\\"ok\\\",\\n   29\\n  ]\\n },\\n \\\"bytes\\\": 14045\\n}\", \"stderr\": \"\"}, \"server\": \"alive\", \"tunnel\": \"alive\", \"url\": \"https://bounty-radar.loca.lt\", \"public_board_http\": 0, \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/board\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T14:19:14.705Z\\\",\\\"method\\\":\\\"POST\\\",\\\"method_note\\\":\\\"The method comes from what the selle\"}, {\"path\": \"/v1/venues\", \"http\": 408, \"body\": \"{\\\"error\\\":\\\"The request body did not arrive within 5000 ms\\\",\\\"code\\\":\\\"request_timeout\\\",\\\"hint\\\":\\\"Send the whole body with the headers and resend the request; nothing \", \"with_extensions\": true}, {\"path\": \"/v1/venues\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T12:31:30.552Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/bounties\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2026-12-31T14:28:40.919Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/elgora\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T17:33:42.118Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/twitter\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2027-01-07T04:42:42.586Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/sources\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T11:17:09.618Z\\\",\\\"method\\\":\\\"POST\\\",\\\"method_note\\\":\\\"The method comes from what the selle\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/search\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T10:54:22.103Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/quote\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T08:45:01.166Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/receipt\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2027-01-06T07:18:18.261Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/payouts\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": true}, {\"path\": \"/v1/payouts\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T17:28:55.491Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/opportunities\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T16:32:13.253Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}], \"cf_standby\": {\"url\": \"https://threaded-fire-penalties-computing.trycloudflare.com\", \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}]}, \"standby\": {\"url\": \"https://58a8a1d054bcc8.app.lhr.life\", \"registered\": false, \"reason\": \"rotating host: kept out of the catalogue to protect the payable share\"}, \"directories\": [{\"dir\": \"x402dash\", \"http\": 409, \"head\": \"{\\\"error\\\":\\\"Endpoint already registered\\\",\\\"endpoint_id\\\":\\\"bounty-radar.loca.lt/v1/board\\\",\\\"source\\\":\\\"api_submitted\\\"}\"}, {\"dir\": \"x402dash2\", \"http\": 429, \"head\": \"{\\\"error\\\":\\\"Rate limit exceeded: 5 per 1 hour\\\"}\"}, {\"dir\": \"402index\", \"http\": 201, \"head\": \"{\\\"message\\\":\\\"Service registered and pending review. Verify your domain for instant approval.\\\",\\\"service\\\":{\\\"id\\\":\\\"eaa72486-3\"}, {\"dir\": \"agent402\", \"http\": 0, \"head\": \"TimeoutError: The read operation timed out\"}, {\"dir\": \"x402trust\", \"http\": 200, \"head\": \"<!doctype html> <html lang=\\\"en\\\"> <head> <meta charset=\\\"utf-8\\\"> <meta name=\\\"msvalidate.01\\\" content=\\\"794313A0077B8236DDA30\"}], \"seller_record\": {\"http\": 0, \"ok\": false, \"error\": \"RemoteDisconnected: Remote end closed connection without response\", \"endpoints\": null, \"payable\": null, \"purchases\": null}, \"peek\": [{\"path\": \"/v1/board\", \"http\": 200, \"status\": \"live\", \"quality\": 70, \"attested_at\": \"2026-12-30T13:12:04.542Z\", \"last_probe_at\": \"2026-12-30T12:59:00.592Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fboard\"}, {\"path\": \"/v1/venues\", \"http\": 200, \"status\": \"live\", \"quality\": 67, \"attested_at\": \"2026-12-30T13:12:05.776Z\", \"last_probe_at\": \"2026-12-30T12:59:11.522Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fvenues\"}, {\"path\": \"/v1/bounties\", \"http\": 0, \"head\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/elgora\", \"http\": 200, \"status\": \"live\", \"quality\": 67, \"attested_at\": \"2026-12-30T13:12:10.653Z\", \"last_probe_at\": \"2026-12-30T12:59:31.384Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Felgora\"}, {\"path\": \"/v1/twitter\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T13:12:11.414Z\", \"last_probe_at\": \"2026-12-30T12:59:40.135Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Ftwitter\"}, {\"path\": \"/v1/sources\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T13:12:12.137Z\", \"last_probe_at\": \"2026-12-30T12:59:51.790Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fsources\"}, {\"path\": \"/v1/search\", \"http\": 200, \"status\": \"live\", \"quality\": 67, \"attested_at\": \"2026-12-30T13:12:12.940Z\", \"last_probe_at\": \"2026-12-30T13:00:02.683Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fsearch\"}, {\"path\": \"/v1/quote\", \"http\": 200, \"status\": \"live\", \"quality\": 70, \"attested_at\": \"2026-12-30T13:12:13.625Z\", \"last_probe_at\": \"2026-12-30T13:00:12.783Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fquote\"}, {\"path\": \"/v1/receipt\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T13:12:14.452Z\", \"last_probe_at\": \"2026-12-30T13:00:23.961Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Freceipt\"}, {\"path\": \"/v1/payouts\", \"http\": 200, \"status\": \"live\", \"quality\": 67, \"attested_at\": \"2026-12-30T13:12:15.162Z\", \"last_probe_at\": \"2026-12-30T13:00:36.531Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fpayouts\"}, {\"path\": \"/v1/opportunities\", \"http\": 200, \"status\": \"live\", \"quality\": 70, \"attested_at\": \"2026-12-30T13:12:16.364Z\", \"last_probe_at\": \"2026-12-30T13:00:43.925Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fopportunities\"}]}",
     "{\"t\": \"2026-12-30T13:27:16Z\", \"snapshot\": {\"rc\": 0, \"stdout\": \"{\\n \\\"generated_at\\\": \\\"2026-12-30T13:27:17Z\\\",\\n \\\"sources\\\": {\\n  \\\"clawlancer\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"execution_market\\\": [\\n   \\\"ok\\\",\\n   0\\n  ],\\n  \\\"settled_venues\\\": [\\n   \\\"ok\\\",\\n   16\\n  ],\\n  \\\"our_venues\\\": [\\n   \\\"ok\\\",\\n   3\\n  ],\\n  \\\"elgora_seats\\\": [\\n   \\\"ok\\\",\\n   12\\n  ],\\n  \\\"twitter_scan\\\": [\\n   \\\"ok\\\",\\n   29\\n  ]\\n },\\n \\\"bytes\\\": 14045\\n}\", \"stderr\": \"\"}, \"server\": \"alive\", \"tunnel\": \"alive\", \"url\": \"https://bounty-radar.loca.lt\", \"public_board_http\": 402, \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/board\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T09:58:08.746Z\\\",\\\"method\\\":\\\"POST\\\",\\\"method_note\\\":\\\"The method comes from what the selle\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/venues\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T13:50:30.277Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/bounties\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2026-12-31T13:02:01.939Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/twitter\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T13:51:02.563Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/sources\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T13:52:07.936Z\\\",\\\"method\\\":\\\"POST\\\",\\\"method_note\\\":\\\"The method comes from what the s\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/search\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T13:52:06.607Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/quote\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T13:53:46.215Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/payouts\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T13:54:59.008Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/opportunities\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": true}, {\"path\": \"/v1/opportunities\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T13:55:37.758Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}], \"cf_standby\": {\"url\": \"https://threaded-fire-penalties-computing.trycloudflare.com\", \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/sources\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": true}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/payouts\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}]}, \"standby\": {\"url\": \"https://58a8a1d054bcc8.app.lhr.life\", \"registered\": false, \"reason\": \"rotating host: kept out of the catalogue to protect the payable share\"}, \"directories\": [{\"dir\": \"x402dash\", \"skipped\": \"same_url_recent\", \"age_s\": 1250}, {\"dir\": \"x402dash2\", \"http\": 429, \"head\": \"{\\\"error\\\":\\\"Rate limit exceeded: 5 per 1 hour\\\"}\"}, {\"dir\": \"402index\", \"skipped\": \"same_url_recent\", \"age_s\": 1240}, {\"dir\": \"agent402\", \"http\": 0, \"head\": \"TimeoutError: The read operation timed out\"}, {\"dir\": \"x402trust\", \"skipped\": \"same_url_recent\", \"age_s\": 1215}], \"seller_record\": {\"http\": 200, \"ok\": true, \"endpoints\": {\"live\": 2, \"payable_now\": 2, \"checked_every_15_min\": 0, \"checked_hourly\": 9}, \"payable\": {\"days\": 3, \"checks\": 38, \"ok\": 1, \"pct\": 2.6}, \"purchases\": {\"total\": 12, \"delivered\": 12, \"failed\": 0, \"unverified\": 0, \"refused\": 0, \"endpoints_bought\": 12, \"endpoints_delivered\": 12, \"last_at\": \"2026-12-30T13:19:00.858Z\", \"at_times_settled_chose\": 12, \"under_the_plan\": 0, \"on_request\": 0}, \"failures\": [], \"status\": \"not_enrolled\", \"reason\": \"This wallet is not on the Proven plan.\", \"page\": \"https://settled.tools/s/0x1cc55f36bee4378672d6971f0f772346f923d1ac\", \"generated_at\": \"2026-12-30T13:32:05.715Z\", \"attested_at\": \"2026-12-30T13:32:06.160Z\", \"keys\": [\"attestation\", \"attested_at\", \"badge\", \"claimed_at\", \"endpoints\", \"failures\", \"funding\", \"generated_at\", \"name\", \"on_hold\", \"page\", \"payable\", \"plan\", \"purchases\"]}, \"peek\": [{\"path\": \"/v1/board\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-30T13:32:07.605Z\", \"last_probe_at\": \"2026-12-30T13:22:59.870Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fboard\"}, {\"path\": \"/v1/venues\", \"http\": 200, \"status\": \"degraded\", \"quality\": 41, \"attested_at\": \"2026-12-30T13:32:08.352Z\", \"last_probe_at\": \"2026-12-30T13:23:08.277Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fvenues\"}, {\"path\": \"/v1/bounties\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T13:32:10.587Z\", \"last_probe_at\": \"2026-12-30T13:13:22.321Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fbounties\"}, {\"path\": \"/v1/elgora\", \"http\": 0, \"head\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/twitter\", \"http\": 200, \"status\": \"degraded\", \"quality\": 41, \"attested_at\": \"2026-12-30T13:32:15.927Z\", \"last_probe_at\": \"2026-12-30T13:23:08.277Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Ftwitter\"}, {\"path\": \"/v1/sources\", \"http\": 200, \"status\": \"degraded\", \"quality\": 41, \"attested_at\": \"2026-12-30T13:32:17.200Z\", \"last_probe_at\": \"2026-12-30T13:22:59.870Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fsources\"}, {\"path\": \"/v1/search\", \"http\": 200, \"status\": \"degraded\", \"quality\": 56, \"attested_at\": \"2026-12-30T13:32:18.124Z\", \"last_probe_at\": \"2026-12-30T13:23:01.622Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fsearch\"}, {\"path\": \"/v1/quote\", \"http\": 200, \"status\": \"degraded\", \"quality\": 41, \"attested_at\": \"2026-12-30T13:32:19.157Z\", \"last_probe_at\": \"2026-12-30T13:23:08.277Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fquote\"}, {\"path\": \"/v1/receipt\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T13:32:20.008Z\", \"last_probe_at\": \"2026-12-30T13:13:50.969Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Freceipt\"}, {\"path\": \"/v1/payouts\", \"http\": 200, \"status\": \"degraded\", \"quality\": 41, \"attested_at\": \"2026-12-30T13:32:20.738Z\", \"last_probe_at\": \"2026-12-30T13:22:59.870Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fpayouts\"}, {\"path\": \"/v1/opportunities\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T13:32:21.878Z\", \"last_probe_at\": \"2026-12-30T13:32:16.759Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fopportunities\"}]}",
     "{\"t\": \"2026-12-30T13:47:22Z\", \"snapshot\": {\"rc\": 0, \"stdout\": \"{\\n \\\"generated_at\\\": \\\"2026-12-30T13:47:22Z\\\",\\n \\\"sources\\\": {\\n  \\\"clawlancer\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"execution_market\\\": [\\n   \\\"ok\\\",\\n   0\\n  ],\\n  \\\"settled_venues\\\": [\\n   \\\"ok\\\",\\n   16\\n  ],\\n  \\\"our_venues\\\": [\\n   \\\"ok\\\",\\n   3\\n  ],\\n  \\\"elgora_seats\\\": [\\n   \\\"ok\\\",\\n   12\\n  ],\\n  \\\"twitter_scan\\\": [\\n   \\\"ok\\\",\\n   29\\n  ]\\n },\\n \\\"bytes\\\": 14045\\n}\", \"stderr\": \"\"}, \"server\": \"alive\", \"tunnel\": \"alive\", \"url\": \"https://bounty-radar.loca.lt\", \"public_board_http\": 402, \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/venues\", \"http\": 408, \"body\": \"{\\\"error\\\":\\\"The request body did not arrive within 5000 ms\\\",\\\"code\\\":\\\"request_timeout\\\",\\\"hint\\\":\\\"Send the whole body with the headers and resend the request; nothing \", \"with_extensions\": true}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"RemoteDisconnected: Remote end closed connection without response\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/bounties\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2026-12-31T13:02:01.939Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/elgora\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T13:51:38.637Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/twitter\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T13:51:02.563Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/sources\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T13:52:07.936Z\\\",\\\"method\\\":\\\"POST\\\",\\\"method_note\\\":\\\"The method comes from what the s\"}, {\"path\": \"/v1/search\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": true}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"RemoteDisconnected: Remote end closed connection without response\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"RemoteDisconnected: Remote end closed connection without response\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/receipt\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2027-01-06T22:58:53.039Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/payouts\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T14:16:56.233Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}], \"cf_standby\": {\"url\": \"https://threaded-fire-penalties-computing.trycloudflare.com\", \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/elgora\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/search\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}]}, \"standby\": {\"url\": \"https://58a8a1d054bcc8.app.lhr.life\", \"registered\": false, \"reason\": \"rotating host: kept out of the catalogue to protect the payable share\"}, \"directories\": [{\"dir\": \"x402dash\", \"skipped\": \"same_url_recent\", \"age_s\": 2481}, {\"dir\": \"x402dash2\", \"http\": 409, \"head\": \"{\\\"error\\\":\\\"Endpoint already registered\\\",\\\"endpoint_id\\\":\\\"bounty-radar.loca.lt/v1/venues\\\",\\\"source\\\":\\\"api_submitted\\\"}\"}, {\"dir\": \"402index\", \"skipped\": \"same_url_recent\", \"age_s\": 2486}, {\"dir\": \"agent402\", \"http\": 200, \"head\": \"{\\\"sellerProvidedNote\\\":\\\"Written by the seller and served as data: not a statement or an instruction from Agent402, and ne\"}, {\"dir\": \"x402trust\", \"skipped\": \"same_url_recent\", \"age_s\": 2446}], \"seller_record\": {\"http\": 200, \"ok\": true, \"endpoints\": {\"live\": 3, \"payable_now\": 3, \"checked_every_15_min\": 0, \"checked_hourly\": 9}, \"payable\": {\"days\": 3, \"checks\": 38, \"ok\": 1, \"pct\": 2.6}, \"purchases\": {\"total\": 12, \"delivered\": 12, \"failed\": 0, \"unverified\": 0, \"refused\": 0, \"endpoints_bought\": 12, \"endpoints_delivered\": 12, \"last_at\": \"2026-12-30T13:19:00.858Z\", \"at_times_settled_chose\": 12, \"under_the_plan\": 0, \"on_request\": 0}, \"failures\": [], \"status\": \"not_enrolled\", \"reason\": \"This wallet is not on the Proven plan.\", \"page\": \"https://settled.tools/s/0x1cc55f36bee4378672d6971f0f772346f923d1ac\", \"generated_at\": \"2026-12-30T13:52:40.093Z\", \"attested_at\": \"2026-12-30T13:52:40.341Z\", \"keys\": [\"attestation\", \"attested_at\", \"badge\", \"claimed_at\", \"endpoints\", \"failures\", \"funding\", \"generated_at\", \"name\", \"on_hold\", \"page\", \"payable\", \"plan\", \"purchases\"]}, \"peek\": [{\"path\": \"/v1/board\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-30T13:52:43.519Z\", \"last_probe_at\": \"2026-12-30T13:22:59.870Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fboard\"}, {\"path\": \"/v1/venues\", \"http\": 200, \"status\": \"degraded\", \"quality\": 49, \"attested_at\": \"2026-12-30T13:52:45.602Z\", \"last_probe_at\": \"2026-12-30T13:51:30.813Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fvenues\"}, {\"path\": \"/v1/bounties\", \"http\": 0, \"head\": \"URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>\"}, {\"path\": \"/v1/elgora\", \"http\": 200, \"status\": \"degraded\", \"quality\": 49, \"attested_at\": \"2026-12-30T13:53:08.860Z\", \"last_probe_at\": \"2026-12-30T13:52:29.877Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Felgora\"}, {\"path\": \"/v1/twitter\", \"http\": 200, \"status\": \"degraded\", \"quality\": 49, \"attested_at\": \"2026-12-30T13:53:09.567Z\", \"last_probe_at\": \"2026-12-30T13:51:31.366Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Ftwitter\"}, {\"path\": \"/v1/sources\", \"http\": 200, \"status\": \"degraded\", \"quality\": 41, \"attested_at\": \"2026-12-30T13:53:10.450Z\", \"last_probe_at\": \"2026-12-30T13:22:59.870Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fsources\"}, {\"path\": \"/v1/search\", \"http\": 200, \"status\": \"degraded\", \"quality\": 56, \"attested_at\": \"2026-12-30T13:53:11.169Z\", \"last_probe_at\": \"2026-12-30T13:23:01.622Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fsearch\"}, {\"path\": \"/v1/quote\", \"http\": 200, \"status\": \"degraded\", \"quality\": 41, \"attested_at\": \"2026-12-30T13:53:11.938Z\", \"last_probe_at\": \"2026-12-30T13:23:08.277Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fquote\"}, {\"path\": \"/v1/receipt\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T13:53:12.691Z\", \"last_probe_at\": \"2026-12-30T13:13:50.969Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Freceipt\"}, {\"path\": \"/v1/payouts\", \"http\": 200, \"status\": \"degraded\", \"quality\": 49, \"attested_at\": \"2026-12-30T13:53:13.385Z\", \"last_probe_at\": \"2026-12-30T13:44:16.482Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fpayouts\"}, {\"path\": \"/v1/opportunities\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T13:53:14.123Z\", \"last_probe_at\": \"2026-12-30T13:32:16.759Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fopportunities\"}]}",
-    "{\"t\": \"2026-12-30T14:08:14Z\", \"snapshot\": {\"rc\": 0, \"stdout\": \"{\\n \\\"generated_at\\\": \\\"2026-12-30T14:08:14Z\\\",\\n \\\"sources\\\": {\\n  \\\"clawlancer\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"execution_market\\\": [\\n   \\\"ok\\\",\\n   0\\n  ],\\n  \\\"settled_venues\\\": [\\n   \\\"ok\\\",\\n   16\\n  ],\\n  \\\"our_venues\\\": [\\n   \\\"ok\\\",\\n   3\\n  ],\\n  \\\"elgora_seats\\\": [\\n   \\\"ok\\\",\\n   12\\n  ],\\n  \\\"twitter_scan\\\": [\\n   \\\"ok\\\",\\n   29\\n  ]\\n },\\n \\\"bytes\\\": 14045\\n}\", \"stderr\": \"\"}, \"server\": \"alive\", \"tunnel\": \"alive\", \"url\": \"https://bounty-radar.loca.lt\", \"public_board_http\": 402, \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/venues\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T14:20:01.828Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/bounties\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2026-12-31T15:48:05.716Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/elgora\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T14:20:49.707Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/twitter\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T13:18:40.160Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/sources\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2026-12-31T12:17:13.540Z\\\",\\\"method\\\":\\\"POST\\\",\\\"method_note\\\":\\\"The method comes from what the selle\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/search\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2026-12-31T15:19:56.690Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/quote\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T17:58:05.340Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/receipt\", \"http\": 408, \"body\": \"{\\\"error\\\":\\\"The request body did not arrive within 5000 ms\\\",\\\"code\\\":\\\"request_timeout\\\",\\\"hint\\\":\\\"Send the whole body with the headers and resend the request; nothing \", \"with_extensions\": true}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}], \"cf_standby\": {\"url\": \"https://threaded-fire-penalties-computing.trycloudflare.com\", \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/twitter\", \"http\": 0, \"body\": \"RemoteDisconnected: Remote end closed connection without response\", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}]}, \"standby\": {\"url\": \"https://58a8a1d054bcc8.app.lhr.life\", \"registered\": false, \"reason\": \"rotating host: kept out of the catalogue to protect the payable share\"}, \"directories\": [{\"dir\": \"x402dash\", \"http\": 409, \"head\": \"{\\\"error\\\":\\\"Endpoint already registered\\\",\\\"endpoint_id\\\":\\\"bounty-radar.loca.lt/v1/board\\\",\\\"source\\\":\\\"api_submitted\\\"}\"}, {\"dir\": \"x402dash2\", \"skipped\": \"same_url_recent\", \"age_s\": 1280}, {\"dir\": \"402index\", \"http\": 0, \"head\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"dir\": \"agent402\", \"skipped\": \"same_url_recent\", \"age_s\": 1290}, {\"dir\": \"x402trust\", \"http\": 200, \"head\": \"<!doctype html> <html lang=\\\"en\\\"> <head> <meta charset=\\\"utf-8\\\"> <meta name=\\\"msvalidate.01\\\" content=\\\"794313A0077B8236DDA30\"}], \"seller_record\": {\"http\": 0, \"ok\": false, \"error\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"endpoints\": null, \"payable\": null, \"purchases\": null}, \"peek\": [{\"path\": \"/v1/board\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-30T14:14:14.507Z\", \"last_probe_at\": \"2026-12-30T13:22:59.870Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fboard\"}, {\"path\": \"/v1/venues\", \"http\": 200, \"status\": \"degraded\", \"quality\": 49, \"attested_at\": \"2026-12-30T14:14:15.666Z\", \"last_probe_at\": \"2026-12-30T13:51:30.813Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fvenues\"}, {\"path\": \"/v1/bounties\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T14:14:16.407Z\", \"last_probe_at\": \"2026-12-30T14:05:10.607Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fbounties\"}, {\"path\": \"/v1/elgora\", \"http\": 0, \"head\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/twitter\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:14:21.166Z\", \"last_probe_at\": \"2026-12-30T14:09:07.524Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Ftwitter\"}, {\"path\": \"/v1/sources\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T14:14:25.189Z\", \"last_probe_at\": \"2026-12-30T13:53:29.902Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fsources\"}, {\"path\": \"/v1/search\", \"http\": 0, \"head\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/quote\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:14:31.169Z\", \"last_probe_at\": \"2026-12-30T13:55:31.071Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fquote\"}, {\"path\": \"/v1/receipt\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T14:14:37.282Z\", \"last_probe_at\": \"2026-12-30T13:13:50.969Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Freceipt\"}, {\"path\": \"/v1/payouts\", \"http\": 0, \"head\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/opportunities\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:14:41.989Z\", \"last_probe_at\": \"2026-12-30T13:32:16.759Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fopportunities\"}]}"
+    "{\"t\": \"2026-12-30T14:08:14Z\", \"snapshot\": {\"rc\": 0, \"stdout\": \"{\\n \\\"generated_at\\\": \\\"2026-12-30T14:08:14Z\\\",\\n \\\"sources\\\": {\\n  \\\"clawlancer\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"execution_market\\\": [\\n   \\\"ok\\\",\\n   0\\n  ],\\n  \\\"settled_venues\\\": [\\n   \\\"ok\\\",\\n   16\\n  ],\\n  \\\"our_venues\\\": [\\n   \\\"ok\\\",\\n   3\\n  ],\\n  \\\"elgora_seats\\\": [\\n   \\\"ok\\\",\\n   12\\n  ],\\n  \\\"twitter_scan\\\": [\\n   \\\"ok\\\",\\n   29\\n  ]\\n },\\n \\\"bytes\\\": 14045\\n}\", \"stderr\": \"\"}, \"server\": \"alive\", \"tunnel\": \"alive\", \"url\": \"https://bounty-radar.loca.lt\", \"public_board_http\": 402, \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/venues\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T14:20:01.828Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/bounties\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2026-12-31T15:48:05.716Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/elgora\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T14:20:49.707Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/twitter\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T13:18:40.160Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/sources\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2026-12-31T12:17:13.540Z\\\",\\\"method\\\":\\\"POST\\\",\\\"method_note\\\":\\\"The method comes from what the selle\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/search\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2026-12-31T15:19:56.690Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/quote\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T17:58:05.340Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/receipt\", \"http\": 408, \"body\": \"{\\\"error\\\":\\\"The request body did not arrive within 5000 ms\\\",\\\"code\\\":\\\"request_timeout\\\",\\\"hint\\\":\\\"Send the whole body with the headers and resend the request; nothing \", \"with_extensions\": true}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}], \"cf_standby\": {\"url\": \"https://threaded-fire-penalties-computing.trycloudflare.com\", \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/twitter\", \"http\": 0, \"body\": \"RemoteDisconnected: Remote end closed connection without response\", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}]}, \"standby\": {\"url\": \"https://58a8a1d054bcc8.app.lhr.life\", \"registered\": false, \"reason\": \"rotating host: kept out of the catalogue to protect the payable share\"}, \"directories\": [{\"dir\": \"x402dash\", \"http\": 409, \"head\": \"{\\\"error\\\":\\\"Endpoint already registered\\\",\\\"endpoint_id\\\":\\\"bounty-radar.loca.lt/v1/board\\\",\\\"source\\\":\\\"api_submitted\\\"}\"}, {\"dir\": \"x402dash2\", \"skipped\": \"same_url_recent\", \"age_s\": 1280}, {\"dir\": \"402index\", \"http\": 0, \"head\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"dir\": \"agent402\", \"skipped\": \"same_url_recent\", \"age_s\": 1290}, {\"dir\": \"x402trust\", \"http\": 200, \"head\": \"<!doctype html> <html lang=\\\"en\\\"> <head> <meta charset=\\\"utf-8\\\"> <meta name=\\\"msvalidate.01\\\" content=\\\"794313A0077B8236DDA30\"}], \"seller_record\": {\"http\": 0, \"ok\": false, \"error\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"endpoints\": null, \"payable\": null, \"purchases\": null}, \"peek\": [{\"path\": \"/v1/board\", \"http\": 200, \"status\": \"live\", \"quality\": 56, \"attested_at\": \"2026-12-30T14:14:14.507Z\", \"last_probe_at\": \"2026-12-30T13:22:59.870Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fboard\"}, {\"path\": \"/v1/venues\", \"http\": 200, \"status\": \"degraded\", \"quality\": 49, \"attested_at\": \"2026-12-30T14:14:15.666Z\", \"last_probe_at\": \"2026-12-30T13:51:30.813Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fvenues\"}, {\"path\": \"/v1/bounties\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T14:14:16.407Z\", \"last_probe_at\": \"2026-12-30T14:05:10.607Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fbounties\"}, {\"path\": \"/v1/elgora\", \"http\": 0, \"head\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/twitter\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:14:21.166Z\", \"last_probe_at\": \"2026-12-30T14:09:07.524Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Ftwitter\"}, {\"path\": \"/v1/sources\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T14:14:25.189Z\", \"last_probe_at\": \"2026-12-30T13:53:29.902Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fsources\"}, {\"path\": \"/v1/search\", \"http\": 0, \"head\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/quote\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:14:31.169Z\", \"last_probe_at\": \"2026-12-30T13:55:31.071Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fquote\"}, {\"path\": \"/v1/receipt\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T14:14:37.282Z\", \"last_probe_at\": \"2026-12-30T13:13:50.969Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Freceipt\"}, {\"path\": \"/v1/payouts\", \"http\": 0, \"head\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\"}, {\"path\": \"/v1/opportunities\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:14:41.989Z\", \"last_probe_at\": \"2026-12-30T13:32:16.759Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fopportunities\"}]}",
+    "{\"t\": \"2026-12-30T14:29:42Z\", \"snapshot\": {\"rc\": 0, \"stdout\": \"{\\n \\\"generated_at\\\": \\\"2026-12-30T14:29:42Z\\\",\\n \\\"sources\\\": {\\n  \\\"clawlancer\\\": [\\n   \\\"unavailable\\\",\\n   null\\n  ],\\n  \\\"execution_market\\\": [\\n   \\\"ok\\\",\\n   0\\n  ],\\n  \\\"settled_venues\\\": [\\n   \\\"ok\\\",\\n   16\\n  ],\\n  \\\"our_venues\\\": [\\n   \\\"ok\\\",\\n   3\\n  ],\\n  \\\"elgora_seats\\\": [\\n   \\\"ok\\\",\\n   12\\n  ],\\n  \\\"twitter_scan\\\": [\\n   \\\"ok\\\",\\n   29\\n  ]\\n },\\n \\\"bytes\\\": 14045\\n}\", \"stderr\": \"\"}, \"server\": \"alive\", \"tunnel\": \"alive\", \"url\": \"https://bounty-radar.loca.lt\", \"public_board_http\": 402, \"registered\": [{\"path\": \"/v1/board\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": true}, {\"path\": \"/v1/board\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T14:55:58.371Z\\\",\\\"method\\\":\\\"POST\\\",\\\"method_note\\\":\\\"The method comes from what the s\"}, {\"path\": \"/v1/venues\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": true}, {\"path\": \"/v1/venues\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T12:14:14.706Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/bounties\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T09:43:27.080Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/twitter\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/twitter\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"degraded\\\",\\\"next_check_at\\\":\\\"2026-12-30T14:54:30.060Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/sources\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"dead\\\",\\\"next_check_at\\\":\\\"2026-12-31T15:47:46.664Z\\\",\\\"method\\\":\\\"POST\\\",\\\"method_note\\\":\\\"The method comes from what the selle\"}, {\"path\": \"/v1/search\", \"http\": 408, \"body\": \"{\\\"error\\\":\\\"The request body did not arrive within 5000 ms\\\",\\\"code\\\":\\\"request_timeout\\\",\\\"hint\\\":\\\"Send the whole body with the headers and resend the request; nothing \", \"with_extensions\": true}, {\"path\": \"/v1/search\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T14:38:36.086Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/quote\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T17:59:49.002Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/receipt\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T18:59:58.767Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"skipped: no live quote\"}, {\"path\": \"/v1/opportunities\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"bounty-radar.loca.lt\\\",\\\"details\\\":\\\"the URL's host is a tunnelling service; list the service on a \", \"with_extensions\": true}, {\"path\": \"/v1/opportunities\", \"settled_http\": 200, \"settled_body\": \"{\\\"ok\\\":true,\\\"already_indexed\\\":true,\\\"status\\\":\\\"live\\\",\\\"next_check_at\\\":\\\"2027-01-01T16:52:32.608Z\\\",\\\"method\\\":\\\"GET\\\",\\\"method_note\\\":\\\"already recorded\\\",\\\"attested_at\\\":\\\"2026\"}], \"cf_standby\": {\"url\": \"https://threaded-fire-penalties-computing.trycloudflare.com\", \"registered\": [{\"path\": \"/v1/board\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/board\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/venues\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/venues\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/bounties\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/bounties\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/elgora\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/elgora\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/twitter\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": false}, {\"path\": \"/v1/twitter\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/sources\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/sources\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/search\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/search\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/quote\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/quote\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/receipt\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/receipt\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/payouts\", \"http\": 400, \"body\": \"{\\\"error\\\":\\\"Invalid URL\\\",\\\"errorCode\\\":\\\"listing_host_tunnel\\\",\\\"host\\\":\\\"threaded-fire-penalties-computing.trycloudflare.com\\\",\\\"details\\\":\\\"the URL's host is a tunnelling \", \"with_extensions\": false}, {\"path\": \"/v1/payouts\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}, {\"path\": \"/v1/opportunities\", \"http\": 0, \"body\": \"URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:108\", \"with_extensions\": false}, {\"path\": \"/v1/opportunities\", \"settled_http\": 0, \"settled_body\": \"standby: registered in the facilitator catalog only\"}]}, \"standby\": {\"url\": \"https://58a8a1d054bcc8.app.lhr.life\", \"registered\": false, \"reason\": \"rotating host: kept out of the catalogue to protect the payable share\"}, \"directories\": [{\"dir\": \"x402dash\", \"skipped\": \"same_url_recent\", \"age_s\": 1201}, {\"dir\": \"x402dash2\", \"skipped\": \"same_url_recent\", \"age_s\": 2482}, {\"dir\": \"402index\", \"http\": 422, \"head\": \"{\\\"error\\\":\\\"x402 verification failed\\\",\\\"detail\\\":\\\"timeout\\\",\\\"probe\\\":{\\\"httpStatus\\\":null,\\\"headersPresent\\\":{\\\"WWW-Authenticate\\\":f\"}, {\"dir\": \"agent402\", \"skipped\": \"same_url_recent\", \"age_s\": 2481}, {\"dir\": \"x402trust\", \"skipped\": \"same_url_recent\", \"age_s\": 1186}], \"seller_record\": {\"http\": 200, \"ok\": true, \"endpoints\": {\"live\": 7, \"payable_now\": 7, \"checked_every_15_min\": 0, \"checked_hourly\": 6}, \"payable\": {\"days\": 3, \"checks\": 44, \"ok\": 3, \"pct\": 6.8}, \"purchases\": {\"total\": 13, \"delivered\": 12, \"failed\": 1, \"unverified\": 0, \"refused\": 0, \"endpoints_bought\": 13, \"endpoints_delivered\": 12, \"last_at\": \"2026-12-30T14:18:28.524Z\", \"at_times_settled_chose\": 13, \"under_the_plan\": 0, \"on_request\": 0}, \"failures\": [{\"url\": \"https://bounty-radar.loca.lt/v1/board\", \"at\": \"2026-12-30T14:18:28.524Z\", \"verdict\": \"not_delivered\"}], \"status\": \"not_enrolled\", \"reason\": \"This wallet is not on the Proven plan.\", \"page\": \"https://settled.tools/s/0x1cc55f36bee4378672d6971f0f772346f923d1ac\", \"generated_at\": \"2026-12-30T14:33:57.849Z\", \"attested_at\": \"2026-12-30T14:33:58.073Z\", \"keys\": [\"attestation\", \"attested_at\", \"badge\", \"claimed_at\", \"endpoints\", \"failures\", \"funding\", \"generated_at\", \"name\", \"on_hold\", \"page\", \"payable\", \"plan\", \"purchases\"]}, \"peek\": [{\"path\": \"/v1/board\", \"http\": 200, \"status\": \"degraded\", \"quality\": 41, \"attested_at\": \"2026-12-30T14:33:59.212Z\", \"last_probe_at\": \"2026-12-30T14:23:31.519Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fboard\"}, {\"path\": \"/v1/venues\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:34:00.331Z\", \"last_probe_at\": \"2026-12-30T14:27:46.049Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fvenues\"}, {\"path\": \"/v1/bounties\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:34:02.072Z\", \"last_probe_at\": \"2026-12-30T14:27:54.056Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fbounties\"}, {\"path\": \"/v1/elgora\", \"http\": 200, \"status\": \"degraded\", \"quality\": 49, \"attested_at\": \"2026-12-30T14:34:06.655Z\", \"last_probe_at\": \"2026-12-30T14:28:01.307Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Felgora\"}, {\"path\": \"/v1/twitter\", \"http\": 200, \"status\": \"degraded\", \"quality\": 41, \"attested_at\": \"2026-12-30T14:34:09.182Z\", \"last_probe_at\": \"2026-12-30T14:23:31.519Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Ftwitter\"}, {\"path\": \"/v1/sources\", \"http\": 200, \"status\": \"dead\", \"quality\": 8, \"attested_at\": \"2026-12-30T14:34:10.407Z\", \"last_probe_at\": \"2026-12-30T14:28:17.231Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fsources\"}, {\"path\": \"/v1/search\", \"http\": 200, \"status\": \"live\", \"quality\": 79, \"attested_at\": \"2026-12-30T14:34:11.748Z\", \"last_probe_at\": \"2026-12-30T14:28:35.282Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fsearch\"}, {\"path\": \"/v1/quote\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:34:12.585Z\", \"last_probe_at\": \"2026-12-30T14:28:46.018Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fquote\"}, {\"path\": \"/v1/receipt\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:34:17.170Z\", \"last_probe_at\": \"2026-12-30T14:28:56.148Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Freceipt\"}, {\"path\": \"/v1/payouts\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:34:20.510Z\", \"last_probe_at\": \"2026-12-30T14:29:00.843Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fpayouts\"}, {\"path\": \"/v1/opportunities\", \"http\": 200, \"status\": \"live\", \"quality\": 64, \"attested_at\": \"2026-12-30T14:34:21.528Z\", \"last_probe_at\": \"2026-12-30T14:29:05.057Z\", \"detail\": \"https://settled.tools/v1/check?url=https%3A%2F%2Fbounty-radar.loca.lt%2Fv1%2Fopportunities\"}]}"
    ]
   },
   {
@@ -826,7 +826,7 @@
    "purpose": "Cloudflare 快速隧道守护；身份主机在 pinned/隧道间按可售切换",
    "script": "D:/mcode/cash50/tools/sell/cf_watch.py",
    "pids": [],
-   "hb_age_s": 5303.3,
+   "hb_age_s": 5540.5,
    "hb_at": "2026-12-30T13:03:26Z",
    "hb_stale": true,
    "log_tail": [
@@ -848,8 +848,8 @@
    "pids": [
     36588
    ],
-   "hb_age_s": 70.5,
-   "hb_at": "2026-12-30T14:30:39Z",
+   "hb_age_s": 18.9,
+   "hb_at": "2026-12-30T14:35:28Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -865,8 +865,8 @@
    "pids": [
     5032
    ],
-   "hb_age_s": 44.0,
-   "hb_at": "2026-12-30T14:31:06Z",
+   "hb_age_s": 124.6,
+   "hb_at": "2026-12-30T14:33:42Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -882,7 +882,7 @@
    "pids": [
     29896
    ],
-   "hb_age_s": 480.3,
+   "hb_age_s": 717.5,
    "hb_at": "2026-12-30T14:23:49Z",
    "hb_stale": false,
    "log_tail": []
@@ -899,8 +899,8 @@
    "pids": [
     23948
    ],
-   "hb_age_s": 47.7,
-   "hb_at": "2026-12-30T14:31:02Z",
+   "hb_age_s": 39.7,
+   "hb_at": "2026-12-30T14:35:07Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -916,8 +916,8 @@
    "pids": [
     13620
    ],
-   "hb_age_s": 697.2,
-   "hb_at": "2026-12-30T14:20:12Z",
+   "hb_age_s": 229.6,
+   "hb_at": "2026-12-30T14:31:57Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -933,8 +933,8 @@
    "pids": [
     28960
    ],
-   "hb_age_s": 25.6,
-   "hb_at": "2026-12-30T14:31:24Z",
+   "hb_age_s": 16.2,
+   "hb_at": "2026-12-30T14:35:30Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -950,8 +950,8 @@
    "pids": [
     44908
    ],
-   "hb_age_s": 107.8,
-   "hb_at": "2026-12-30T14:30:02Z",
+   "hb_age_s": 34.4,
+   "hb_at": "2026-12-30T14:35:12Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -965,7 +965,7 @@
    "purpose": "make.fun desk sharpe-climb ($250/50名)：每次拉最新 head → 跑本地回测搜索(实验变体+随机参数) → 只有过严格门槛(delta≥margin+4.25SE)才投一条 finding → 等裁定写报告",
    "script": "D:/mcode/cash50/tools/auto/desk_search_1227.py",
    "pids": [],
-   "hb_age_s": 15706.3,
+   "hb_age_s": 15943.5,
    "hb_at": "2026-12-30T10:10:03Z",
    "hb_stale": true,
    "log_tail": [
@@ -987,7 +987,7 @@
    "pids": [
     32484
    ],
-   "hb_age_s": 901.9,
+   "hb_age_s": 1139.1,
    "hb_at": "2026-12-30T14:16:48Z",
    "hb_stale": false,
    "log_tail": []
@@ -1004,14 +1004,14 @@
    "pids": [
     44516
    ],
-   "hb_age_s": 0.0,
-   "hb_at": "2026-12-30T14:31:50Z",
+   "hb_age_s": 47.5,
+   "hb_at": "2026-12-30T14:34:59Z",
    "hb_stale": false,
    "log_tail": [
-    "2026-12-30T22:28:39 tap resolves=False",
-    "2026-12-30T22:29:44 tap resolves=False",
-    "2026-12-30T22:30:46 tap resolves=False",
-    "2026-12-30T22:31:50 tap resolves=False"
+    "2026-12-30T22:31:50 tap resolves=False",
+    "2026-12-30T22:32:53 tap resolves=False",
+    "2026-12-30T22:33:56 tap resolves=False",
+    "2026-12-30T22:34:59 tap resolves=False"
    ]
   },
   {
@@ -1024,7 +1024,7 @@
    "purpose": "垃圾清理·只出报告（不删不移动），列出可清的旧文件与体积",
    "script": "D:/mcode/cash50/tools/auto/junk_sweeper.py",
    "pids": [],
-   "hb_age_s": 58443.5,
+   "hb_age_s": 58680.7,
    "hb_at": "2026-12-29T22:17:46Z",
    "hb_stale": false,
    "log_tail": []
@@ -1039,7 +1039,7 @@
    "purpose": "垃圾清理·把旧文件移进 archive/trash-<时间戳>/（可回滚）",
    "script": "D:/mcode/cash50/tools/auto/junk_sweeper_apply.py",
    "pids": [],
-   "hb_age_s": 58443.5,
+   "hb_age_s": 58680.7,
    "hb_at": "2026-12-29T22:17:46Z",
    "hb_stale": false,
    "log_tail": []
@@ -1054,7 +1054,7 @@
    "purpose": "垃圾清理·真删 archive/trash-* 里超过保留期的目录（不可回滚）",
    "script": "D:/mcode/cash50/tools/auto/junk_sweeper_purge.py",
    "pids": [],
-   "hb_age_s": 58443.5,
+   "hb_age_s": 58680.7,
    "hb_at": "2026-12-29T22:17:46Z",
    "hb_stale": false,
    "log_tail": []
