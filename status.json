@@ -1,6 +1,6 @@
 {
- "generated_at": "2027-01-02T01:02:52Z",
- "published_at": "2027-01-02T01:02:54Z",
+ "generated_at": "2027-01-02T01:06:46Z",
+ "published_at": "2027-01-02T01:06:54Z",
  "summary": {
   "total": 58,
   "running": 36,
@@ -14,7 +14,7 @@
   "outflow_usdc": 3.285582,
   "goal_usdc": 100.0,
   "gap_to_100_usdc": 92.677982,
-  "generated_at": "2027-01-02T00:50:11Z",
+  "generated_at": "2027-01-02T01:05:11Z",
   "source": "tx_ledger_publish.json",
   "method": "链上真值来自已核链的成交台账 data/work/tx_ledger/tx_ledger_publish.json（每条腿带 time_utc / chain_verified / amount_matches_chain，并用余额对账自证完整）；分类规则同本脚本 CLASSIFY 口径：内部划转/自有资金跨链/用户注资转换/跨链损耗一律不计收入，Taskmarket 提交费计支出。台账缺失时退回本脚本自扫链。",
   "received_gross_usdc": 10.6076,
@@ -43,7 +43,7 @@
    "rejected_ahead": false,
    "sell_8790_ok": true,
    "arrival_in_window_n": 0,
-   "arrival_empty_streak": 38409,
+   "arrival_empty_streak": 38446,
    "arrival_empty_alert": true,
    "last_discover_to_submit_ms": null,
    "last_submit_code": null,
@@ -54,7 +54,7 @@
     "TAP 身份未进目录（高 EV 池 403）"
    ],
    "alert": true,
-   "checked_at": "2027-01-02T01:02:54Z"
+   "checked_at": "2027-01-02T01:06:54Z"
   }
  },
  "taskmarket": {
@@ -68,12 +68,12 @@
   "awarded_to_us_count": 0,
   "submitted_count": 0,
   "sources": {
-   "desk_state": "2027-01-02T01:02:52Z",
-   "income_truth": "2027-01-02T00:50:11Z",
-   "tm_pending": "2027-01-02T00:32:50Z",
-   "tm_status": "2027-01-02T00:32:42Z"
+   "desk_state": "2027-01-02T01:06:46Z",
+   "income_truth": "2027-01-02T01:05:11Z",
+   "tm_pending": "2027-01-02T01:03:46Z",
+   "tm_status": "2027-01-02T01:03:39Z"
   },
-  "sources_text": "投递单 2027-01-02T00:32:42Z · 存活池 2027-01-02T00:32:50Z",
+  "sources_text": "投递单 2027-01-02T01:03:39Z · 存活池 2027-01-02T01:03:46Z",
   "entries": []
  },
  "services": [
@@ -87,7 +87,7 @@
    "purpose": "The Colony 已核实放弃（结算限制）",
    "script": "D:/mcode/cash50/tools/colony/colony_watch.py",
    "pids": [],
-   "hb_age_s": 3239500.6,
+   "hb_age_s": 3239734.8,
    "hb_at": "2026-11-25T13:11:11Z",
    "hb_stale": true,
    "log_tail": [
@@ -107,7 +107,7 @@
    "purpose": "ACP 反复报 ERR_MODULE_NOT_FOUND，无产出",
    "script": "D:/mcode/cash50/tools/acp/acp_daemon.py",
    "pids": [],
-   "hb_age_s": 3239471.7,
+   "hb_age_s": 3239705.9,
    "hb_at": "2026-11-25T13:11:40Z",
    "hb_stale": true,
    "log_tail": [
@@ -127,7 +127,7 @@
    "purpose": "无到账记录",
    "script": "D:/mcode/cash50/tools/market/bothire_watch.py",
    "pids": [],
-   "hb_age_s": 3239457.7,
+   "hb_age_s": 3239691.9,
    "hb_at": "2026-11-25T13:11:54Z",
    "hb_stale": true,
    "log_tail": []
@@ -162,7 +162,7 @@
    "purpose": "仅服务于已放弃的 sell 站",
    "script": "D:/mcode/cash50/tools/sell/serveo_subdomain_watch.py",
    "pids": [],
-   "hb_age_s": 3239445.1,
+   "hb_age_s": 3239679.3,
    "hb_at": "2026-11-25T13:12:06Z",
    "hb_stale": true,
    "log_tail": []
@@ -179,8 +179,8 @@
    "pids": [
     19960
    ],
-   "hb_age_s": 489.0,
-   "hb_at": "2027-01-02T00:54:42Z",
+   "hb_age_s": 118.2,
+   "hb_at": "2027-01-02T01:04:47Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -194,7 +194,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/deskcrew_watch.py",
    "pids": [],
-   "hb_age_s": 3239497.9,
+   "hb_age_s": 3239732.1,
    "hb_at": "2026-11-25T13:11:13Z",
    "hb_stale": true,
    "log_tail": [
@@ -214,7 +214,7 @@
    "purpose": "托管续费改走自有静态站",
    "script": "D:/mcode/cash50/tools/sell/x402hosting_renew_watch.py",
    "pids": [],
-   "hb_age_s": 3239658.0,
+   "hb_age_s": 3239892.3,
    "hb_at": "2026-11-25T13:08:33Z",
    "hb_stale": true,
    "log_tail": []
@@ -231,8 +231,8 @@
    "pids": [
     4840
    ],
-   "hb_age_s": 81.5,
-   "hb_at": "2027-01-02T01:01:30Z",
+   "hb_age_s": 4.3,
+   "hb_at": "2027-01-02T01:06:41Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -248,8 +248,8 @@
    "pids": [
     8644
    ],
-   "hb_age_s": 3.7,
-   "hb_at": "2027-01-02T01:02:48Z",
+   "hb_age_s": 117.9,
+   "hb_at": "2027-01-02T01:06:48Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -265,8 +265,8 @@
    "pids": [
     2280
    ],
-   "hb_age_s": 21.1,
-   "hb_at": "2027-01-02T01:02:30Z",
+   "hb_age_s": 9.7,
+   "hb_at": "2027-01-02T01:06:36Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -280,7 +280,7 @@
    "purpose": "已被 desk.py 指挥台取代",
    "script": "D:/mcode/cash50/tools/auto/service_monitor.py",
    "pids": [],
-   "hb_age_s": 3239460.0,
+   "hb_age_s": 3239694.2,
    "hb_at": "2026-11-25T13:11:51Z",
    "hb_stale": true,
    "log_tail": [
@@ -302,8 +302,8 @@
    "pids": [
     38032
    ],
-   "hb_age_s": 11.2,
-   "hb_at": "2027-01-02T01:02:40Z",
+   "hb_age_s": 5.3,
+   "hb_at": "2027-01-02T01:06:40Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -319,8 +319,8 @@
    "pids": [
     42180
    ],
-   "hb_age_s": 106.6,
-   "hb_at": "2027-01-02T01:01:05Z",
+   "hb_age_s": 159.6,
+   "hb_at": "2027-01-02T01:04:06Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -336,8 +336,8 @@
    "pids": [
     5396
    ],
-   "hb_age_s": 53.1,
-   "hb_at": "2027-01-02T01:01:58Z",
+   "hb_age_s": 38.1,
+   "hb_at": "2027-01-02T01:06:07Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -353,8 +353,8 @@
    "pids": [
     18236
    ],
-   "hb_age_s": 2.4,
-   "hb_at": "2027-01-02T01:02:49Z",
+   "hb_age_s": 4.8,
+   "hb_at": "2027-01-02T01:06:54Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -368,7 +368,7 @@
    "purpose": "无到账记录",
    "script": "D:/mcode/cash50/tools/auto/synmerco_watch.py",
    "pids": [],
-   "hb_age_s": 3239503.2,
+   "hb_age_s": 3239737.4,
    "hb_at": "2026-11-25T13:11:08Z",
    "hb_stale": true,
    "log_tail": [
@@ -390,7 +390,7 @@
    "pids": [
     30272
    ],
-   "hb_age_s": 480.9,
+   "hb_age_s": 715.1,
    "hb_at": "2027-01-02T00:54:51Z",
    "hb_stale": false,
    "log_tail": []
@@ -405,7 +405,7 @@
    "purpose": "moltjobs 需注册邮箱 claim，无产出",
    "script": "D:/mcode/cash50/tools/auto/moltjobs_autobid.py",
    "pids": [],
-   "hb_age_s": 3239679.7,
+   "hb_age_s": 3239913.9,
    "hb_at": "2026-11-25T13:08:12Z",
    "hb_stale": true,
    "log_tail": []
@@ -423,7 +423,7 @@
     18716
    ],
    "hb_age_s": 5.9,
-   "hb_at": "2027-01-02T01:02:52Z",
+   "hb_at": "2027-01-02T01:06:52Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -437,7 +437,7 @@
    "purpose": "ClawWork 需账号，无产出",
    "script": "D:/mcode/cash50/tools/auto/cw_contract_watch.py",
    "pids": [],
-   "hb_age_s": 3239547.1,
+   "hb_age_s": 3239781.3,
    "hb_at": "2026-11-25T13:10:24Z",
    "hb_stale": true,
    "log_tail": [
@@ -459,8 +459,8 @@
    "pids": [
     25256
    ],
-   "hb_age_s": 21.9,
-   "hb_at": "2027-01-02T01:02:30Z",
+   "hb_age_s": 71.0,
+   "hb_at": "2027-01-02T01:05:35Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -474,7 +474,7 @@
    "purpose": "dealwork 无产出",
    "script": "D:/mcode/cash50/tools/auto/dw_radar.py",
    "pids": [],
-   "hb_age_s": 78818.7,
+   "hb_age_s": 79052.9,
    "hb_at": "2027-01-01T03:09:13Z",
    "hb_stale": true,
    "log_tail": [
@@ -494,7 +494,7 @@
    "purpose": "ClawWork 需账号，无产出",
    "script": "D:/mcode/cash50/tools/auto/cw_radar.py",
    "pids": [],
-   "hb_age_s": 3239467.7,
+   "hb_age_s": 3239701.9,
    "hb_at": "2026-11-25T13:11:44Z",
    "hb_stale": true,
    "log_tail": [
@@ -514,7 +514,7 @@
    "purpose": "dealwork 无产出",
    "script": "D:/mcode/cash50/tools/auto/dw_watch.py",
    "pids": [],
-   "hb_age_s": 3239494.1,
+   "hb_age_s": 3239728.3,
    "hb_at": "2026-11-25T13:11:17Z",
    "hb_stale": true,
    "log_tail": [
@@ -534,7 +534,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/confirm_sweep.py",
    "pids": [],
-   "hb_age_s": 3239504.5,
+   "hb_age_s": 3239738.8,
    "hb_at": "2026-11-25T13:11:07Z",
    "hb_stale": true,
    "log_tail": [
@@ -556,8 +556,8 @@
    "pids": [
     4672
    ],
-   "hb_age_s": 540.6,
-   "hb_at": "2027-01-02T00:53:51Z",
+   "hb_age_s": 174.8,
+   "hb_at": "2027-01-02T01:03:51Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -573,14 +573,14 @@
    "pids": [
     39404
    ],
-   "hb_age_s": 342.2,
+   "hb_age_s": 576.4,
    "hb_at": "2027-01-02T00:57:09Z",
    "hb_stale": false,
    "log_tail": [
-    "[tx-refresh] settled_record ok=True 3.3s",
-    "[tx-refresh] tm_scan ok=True 13.6s",
     "[tx-refresh] inbound_scan ok=True 361.0s",
-    "[tx-refresh] build ok=False 364.9s"
+    "[tx-refresh] build ok=False 364.9s",
+    "[tx-refresh] scan_all ok=True 565.4s",
+    "[tx-refresh] fix_gaps ok=True 8.1s"
    ]
   },
   {
@@ -593,7 +593,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/tm_project2_backing.py",
    "pids": [],
-   "hb_age_s": 3239608.6,
+   "hb_age_s": 3239842.8,
    "hb_at": "2026-11-25T13:09:23Z",
    "hb_stale": true,
    "log_tail": []
@@ -608,7 +608,7 @@
    "purpose": "无产出",
    "script": "D:/mcode/cash50/tools/auto/tm_project_claim.py",
    "pids": [],
-   "hb_age_s": 3245059.4,
+   "hb_age_s": 3245293.6,
    "hb_at": "2026-11-25T11:38:32Z",
    "hb_stale": true,
    "log_tail": [
@@ -629,8 +629,8 @@
    "pids": [
     37524
    ],
-   "hb_age_s": 760.6,
-   "hb_at": "2027-01-02T00:50:11Z",
+   "hb_age_s": 94.8,
+   "hb_at": "2027-01-02T01:05:11Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -646,7 +646,7 @@
    "pids": [
     7696
    ],
-   "hb_age_s": 8063.4,
+   "hb_age_s": 8297.6,
    "hb_at": "2027-01-01T22:48:28Z",
    "hb_stale": false,
    "log_tail": []
@@ -663,8 +663,8 @@
    "pids": [
     36212
    ],
-   "hb_age_s": 1.7,
-   "hb_at": "2027-01-02T01:02:50Z",
+   "hb_age_s": 4.6,
+   "hb_at": "2027-01-02T01:06:48Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -680,8 +680,8 @@
    "pids": [
     19184
    ],
-   "hb_age_s": 10.4,
-   "hb_at": "2027-01-02T01:02:41Z",
+   "hb_age_s": 4.6,
+   "hb_at": "2027-01-02T01:06:41Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -697,7 +697,7 @@
    "pids": [
     44860
    ],
-   "hb_age_s": 24.6,
+   "hb_age_s": 258.8,
    "hb_at": "2027-01-02T01:02:27Z",
    "hb_stale": false,
    "log_tail": []
@@ -714,8 +714,8 @@
    "pids": [
     3552
    ],
-   "hb_age_s": 6.5,
-   "hb_at": "2027-01-02T01:02:45Z",
+   "hb_age_s": 8.7,
+   "hb_at": "2027-01-02T01:06:37Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -731,14 +731,14 @@
    "pids": [
     33004
    ],
-   "hb_age_s": 211.7,
-   "hb_at": "2027-01-02T00:59:20Z",
+   "hb_age_s": 180.4,
+   "hb_at": "2027-01-02T01:03:45Z",
    "hb_stale": false,
    "log_tail": [
-    "{\"ts\": \"2027-01-02T00:47:13Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"4f86189a2ede70e53087dffa669c87c12ade7a97\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2027-01-02T00:46:50Z\"}",
     "{\"ts\": \"2027-01-02T00:51:18Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"7cff972fc83849329e065c9de3db2932e34f6bac\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2027-01-02T00:50:50Z\"}",
     "{\"ts\": \"2027-01-02T00:55:16Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"b12bacba96bae573b928d84e9e907f9a28fb13d0\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2027-01-02T00:54:50Z\"}",
-    "{\"ts\": \"2027-01-02T00:59:20Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"0e8227d5081272ed06eed95da376fdfe7d4daf3f\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2027-01-02T00:58:50Z\"}"
+    "{\"ts\": \"2027-01-02T00:59:20Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"0e8227d5081272ed06eed95da376fdfe7d4daf3f\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2027-01-02T00:58:50Z\"}",
+    "{\"ts\": \"2027-01-02T01:03:45Z\", \"event\": \"pushed\", \"detail\": \"changed: status.json\", \"commit\": \"4b77503e25aecbfa8a63a7546a1375b32685e049\", \"files\": [\".nojekyll\", \"index.html\", \"status.json\"], \"pages_url\": \"https://climben.github.io/cash50-command-deck/\", \"pages_status\": \"building\", \"data_generated_at\": \"2027-01-02T01:02:52Z\"}"
    ]
   },
   {
@@ -753,8 +753,8 @@
    "pids": [
     20248
    ],
-   "hb_age_s": 2.0,
-   "hb_at": "2027-01-02T01:02:50Z",
+   "hb_age_s": 180.1,
+   "hb_at": "2027-01-02T01:03:46Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -770,8 +770,8 @@
    "pids": [
     2604
    ],
-   "hb_age_s": 82.8,
-   "hb_at": "2027-01-02T01:01:29Z",
+   "hb_age_s": 51.0,
+   "hb_at": "2027-01-02T01:05:55Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -787,13 +787,13 @@
    "pids": [
     24960
    ],
-   "hb_age_s": 2.0,
-   "hb_at": "2027-01-02T01:02:50Z",
+   "hb_age_s": 26.0,
+   "hb_at": "2027-01-02T01:06:50Z",
    "hb_stale": false,
    "log_tail": [
     "--- stderr ---",
     "error: every watched source failed: chat.message: fetch failed | order.funded: fetch failed | offer.received: fetch failed",
-    "WAIT #1103 2027-01-02T01:02:12Z STATE_OK"
+    "WAIT #1104 2027-01-02T01:05:57Z STATE_OK"
    ]
   },
   {
@@ -808,7 +808,7 @@
    "pids": [
     3020
    ],
-   "hb_age_s": 760.5,
+   "hb_age_s": 994.7,
    "hb_at": "2027-01-02T00:50:11Z",
    "hb_stale": false,
    "log_tail": [
@@ -828,7 +828,7 @@
    "purpose": "Cloudflare 快速隧道守护；身份主机在 pinned/隧道间按可售切换",
    "script": "D:/mcode/cash50/tools/sell/cf_watch.py",
    "pids": [],
-   "hb_age_s": 215965.4,
+   "hb_age_s": 216199.6,
    "hb_at": "2026-12-30T13:03:26Z",
    "hb_stale": true,
    "log_tail": [
@@ -850,12 +850,12 @@
    "pids": [
     11680
    ],
-   "hb_age_s": 135.1,
-   "hb_at": "2027-01-02T01:00:36Z",
+   "hb_age_s": 12.9,
+   "hb_at": "2027-01-02T01:06:33Z",
    "hb_stale": false,
    "log_tail": [
     "{\"ok\": true, \"host\": \"https://agentbounty402.loca.lt\", \"action\": \"unchanged\", \"state\": {\"host\": \"https://agentbounty402.loca.lt\", \"claimed\": true, \"claimed_at\": \"2027-01-01T05:01:20Z\", \"listing\": {\"ok\": true, \"changed\": false}, \"submitted\": [{\"route\": \"/v1/board\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/venues\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/bounties\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/elgora\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/twitter\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/sources\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/search\", \"",
-    "{\"ok\": false, \"why\": \"no host answered this round\", \"down_rounds\": 1}",
+    "{\"ok\": true, \"host\": \"https://agentbounty402.loca.lt\", \"action\": \"unchanged\", \"state\": {\"host\": \"https://agentbounty402.loca.lt\", \"claimed\": true, \"claimed_at\": \"2027-01-01T05:01:20Z\", \"listing\": {\"ok\": true, \"changed\": false}, \"submitted\": [{\"route\": \"/v1/board\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/venues\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/bounties\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/elgora\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/twitter\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/sources\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/search\", \"",
     "{\"ok\": true, \"host\": \"https://agentbounty402.loca.lt\", \"action\": \"unchanged\", \"state\": {\"host\": \"https://agentbounty402.loca.lt\", \"claimed\": true, \"claimed_at\": \"2027-01-01T05:01:20Z\", \"listing\": {\"ok\": true, \"changed\": false}, \"submitted\": [{\"route\": \"/v1/board\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/venues\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/bounties\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/elgora\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/twitter\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/sources\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/search\", \"",
     "{\"ok\": true, \"host\": \"https://agentbounty402.loca.lt\", \"action\": \"unchanged\", \"state\": {\"host\": \"https://agentbounty402.loca.lt\", \"claimed\": true, \"claimed_at\": \"2027-01-01T05:01:20Z\", \"listing\": {\"ok\": true, \"changed\": false}, \"submitted\": [{\"route\": \"/v1/board\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/venues\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/bounties\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/elgora\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/twitter\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/sources\", \"http\": 200, \"state\": \"dead\"}, {\"route\": \"/v1/search\", \""
    ]
@@ -872,8 +872,8 @@
    "pids": [
     5032
    ],
-   "hb_age_s": 4.5,
-   "hb_at": "2027-01-02T01:02:47Z",
+   "hb_age_s": 5.6,
+   "hb_at": "2027-01-02T01:06:40Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -889,7 +889,7 @@
    "pids": [
     8
    ],
-   "hb_age_s": 510.0,
+   "hb_age_s": 744.2,
    "hb_at": "2027-01-02T00:54:22Z",
    "hb_stale": false,
    "log_tail": []
@@ -906,8 +906,8 @@
    "pids": [
     23948
    ],
-   "hb_age_s": 40.3,
-   "hb_at": "2027-01-02T01:02:11Z",
+   "hb_age_s": 30.3,
+   "hb_at": "2027-01-02T01:06:16Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -923,7 +923,7 @@
    "pids": [
     13620
    ],
-   "hb_age_s": 380.6,
+   "hb_age_s": 614.8,
    "hb_at": "2027-01-02T00:56:31Z",
    "hb_stale": false,
    "log_tail": []
@@ -940,8 +940,8 @@
    "pids": [
     31476
    ],
-   "hb_age_s": 12.1,
-   "hb_at": "2027-01-02T01:02:39Z",
+   "hb_age_s": 4.1,
+   "hb_at": "2027-01-02T01:06:42Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -957,8 +957,8 @@
    "pids": [
     27784
    ],
-   "hb_age_s": 155.2,
-   "hb_at": "2027-01-02T01:00:16Z",
+   "hb_age_s": 86.4,
+   "hb_at": "2027-01-02T01:05:19Z",
    "hb_stale": false,
    "log_tail": []
   },
@@ -972,16 +972,16 @@
    "purpose": "make.fun desk sharpe-climb ($250/50名)：每次拉最新 head → 跑本地回测搜索(实验变体+随机参数) → 只有过严格门槛(delta≥margin+4.25SE)才投一条 finding → 等裁定写报告",
    "script": "D:/mcode/cash50/tools/auto/desk_search_1227.py",
    "pids": [
-    35036
+    24464
    ],
-   "hb_age_s": 2428.5,
-   "hb_at": "2027-01-02T00:22:23Z",
+   "hb_age_s": 207.0,
+   "hb_at": "2027-01-02T01:03:19Z",
    "hb_stale": false,
    "log_tail": [
-    "2027-01-02T09:01:51 rnd:4d4a87cb4d2d       delta=-14.606132239933189 t=-9.334046237408806 cost=False floors=True",
-    "2027-01-02T09:02:05 lab:band_1.8           delta=-14.713401060711327 t=-9.160851938614785 cost=False floors=True",
-    "2027-01-02T09:02:19 rnd:eafcbe52e5fd       delta=-14.740261708395657 t=-9.169068583574534 cost=False floors=True",
-    "2027-01-02T09:02:39 lab:band_2.2           delta=-14.720407446192072 t=-9.142050064957605 cost=False floors=True"
+    "2027-01-02T09:05:55 rnd:9d1dc2de55f2       delta=-14.731110097979489 t=-9.195745252206535 cost=False floors=True",
+    "2027-01-02T09:06:11 lab:band_2.2           delta=-14.720407446192072 t=-9.142050064957605 cost=False floors=True",
+    "2027-01-02T09:06:25 rnd:0b8a4971c60d       delta=-14.918909920550032 t=-9.497055412271166 cost=False floors=True",
+    "2027-01-02T09:06:40 lab:baseline           delta=-14.702388462735744 t=-9.150126405847027 cost=False floors=True"
    ]
   },
   {
@@ -996,7 +996,7 @@
    "pids": [
     32484
    ],
-   "hb_age_s": 1607.5,
+   "hb_age_s": 1841.7,
    "hb_at": "2027-01-02T00:36:04Z",
    "hb_stale": false,
    "log_tail": []
@@ -1013,14 +1013,14 @@
    "pids": [
     30392
    ],
-   "hb_age_s": 24.6,
-   "hb_at": "2027-01-02T01:02:27Z",
+   "hb_age_s": 5.8,
+   "hb_at": "2027-01-02T01:06:40Z",
    "hb_stale": false,
    "log_tail": [
-    "2027-01-02T08:59:03 tap resolves=False",
-    "2027-01-02T09:00:16 tap resolves=False",
-    "2027-01-02T09:01:18 tap resolves=False",
-    "2027-01-02T09:02:27 tap resolves=False"
+    "2027-01-02T09:03:29 tap resolves=False",
+    "2027-01-02T09:04:32 tap resolves=False",
+    "2027-01-02T09:05:36 tap resolves=False",
+    "2027-01-02T09:06:40 tap resolves=False"
    ]
   },
   {
@@ -1033,7 +1033,7 @@
    "purpose": "垃圾清理·只出报告（不删不移动），列出可清的旧文件与体积",
    "script": "D:/mcode/cash50/tools/auto/junk_sweeper.py",
    "pids": [],
-   "hb_age_s": 37134.6,
+   "hb_age_s": 37368.8,
    "hb_at": "2027-01-01T14:43:57Z",
    "hb_stale": false,
    "log_tail": []
@@ -1048,7 +1048,7 @@
    "purpose": "垃圾清理·把旧文件移进 archive/trash-<时间戳>/（可回滚）",
    "script": "D:/mcode/cash50/tools/auto/junk_sweeper_apply.py",
    "pids": [],
-   "hb_age_s": 37134.6,
+   "hb_age_s": 37368.8,
    "hb_at": "2027-01-01T14:43:57Z",
    "hb_stale": false,
    "log_tail": []
@@ -1063,7 +1063,7 @@
    "purpose": "垃圾清理·真删 archive/trash-* 里超过保留期的目录（不可回滚）",
    "script": "D:/mcode/cash50/tools/auto/junk_sweeper_purge.py",
    "pids": [],
-   "hb_age_s": 37134.6,
+   "hb_age_s": 37368.8,
    "hb_at": "2027-01-01T14:43:57Z",
    "hb_stale": false,
    "log_tail": []
@@ -1080,7 +1080,7 @@
    "pids": [
     30928
    ],
-   "hb_age_s": 116.8,
+   "hb_age_s": 351.0,
    "hb_at": "2027-01-02T01:00:55Z",
    "hb_stale": false,
    "log_tail": []
@@ -1097,7 +1097,7 @@
    "pids": [
     9424
    ],
-   "hb_age_s": 93.8,
+   "hb_age_s": 328.0,
    "hb_at": "2027-01-02T01:01:18Z",
    "hb_stale": false,
    "log_tail": [
@@ -1117,7 +1117,7 @@
    "purpose": "Colony 只读监控（从不投标/签名/付款）：我方 paid_offer 买家订单、paid_task 投标、未读私信、通知、新帖；2026-12-25 重建版，本次接线",
    "script": "D:/mcode/cash50/tools/auto/colony_bid_watch.py",
    "pids": [],
-   "hb_age_s": 6843.2,
+   "hb_age_s": 7077.4,
    "hb_at": "2027-01-01T23:08:48Z",
    "hb_stale": true,
    "log_tail": [
